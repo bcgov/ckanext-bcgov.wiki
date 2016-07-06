@@ -21,27 +21,26 @@ Issues move through the following states:
 - purge ghost users
 
 #### 1.4
-- geographic data extraction UI
-- resolve issues with DataPusher/DataStore latenacy
-- improve timing associated with less privileged roles
-- implement Swagger based Console for API experimentation
-- share information on date of update and filesize
-- investigate record schema
+- confirm functions of OFI API will work for DWDS interface
+- upgrade to CKAN 2.5.2 
 
 #### 1.5
+- include information on date of update and filesize for filestore resources
+- determine if issues with DataPusher/DataStore and latency remain
+- determine if timing of organization views and record updates remain for editors
+- investigate potential to merge record schema / use scheming
 - improve map preview
-- move from sectors to subject
-- update record schema
-- implemenent DCAT
-- include layernames
-- make UI improvements
+
 
 #### 1.6
+- update schema
+- include layernames in schema and UI
+- move from sectors to subjects
+- implement geographic data extraction UI
 - implement 3rd party authentication
-- enable 'follow' functionality
 - replace role authorization store
 
 #### 1.7
-- implement CKAN 2.5
+- implement Swagger based Console for API experimentation
 - establish high-availability
-- upgrade DB/SOLR
+- implement DCAT
