@@ -20,6 +20,9 @@ Issues move through the following states:
 - investigate timing associated with less privileged roles
 - purge ghost users
 
+#### 1.3.1:
+- hotfix to deal with MapQuest maptiles change in service
+
 #### 1.4
 - confirm functions of OFI API will work for DWDS interface
 - upgrade to CKAN 2.5.2 
