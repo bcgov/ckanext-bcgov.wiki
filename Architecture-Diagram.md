@@ -1,0 +1,1 @@
+[Architecture Diagram](http://webapps.bcgov/guide/edc/architecture-diagram/)
