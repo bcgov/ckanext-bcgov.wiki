@@ -36,6 +36,10 @@ Issues move through the following states:
 #### 1.5.2
 - resolve issue with Google Analytics recording
 - resolve issue with mult-language availability - remove to prevent indexing by bots
+- minor change to UI for lineage and purpose 
+- remove not used fields in apps and webservice schema
+- resolve unable to add new organizations
+- modify ini to support grid_view resource_view
 
 #### 1.6
 - implement geographic data extraction UI
