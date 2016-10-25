@@ -42,9 +42,9 @@ Issues move through the following states:
 - modify ini to support grid_view resource_view
 
 #### 1.6
-- implement geographic data extraction UI
-- implement Swagger based Console for API experimentation
-- replace role authorization store
+- implement integrated geographic data extraction into UI - OFI
+- implement Swagger based Console for API experimentation 
+- create dashboard to show organizations an editor has access to
 - implement DCAT
 
 #### 1.7
