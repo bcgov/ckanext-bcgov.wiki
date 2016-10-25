@@ -32,18 +32,23 @@ Issues move through the following states:
 - determine if issues with DataPusher/DataStore and latency remain
 - determine if timing of organization views and record updates remain for editors
 - investigate potential to merge record schema / use scheming
-- improve map preview
 
+#### 1.5.2
+- resolve issue with Google Analytics recording
+- resolve issue with mult-language availability - remove to prevent indexing by bots
 
 #### 1.6
-- update schema
-- include layernames in schema and UI
-- move from sectors to subjects
 - implement geographic data extraction UI
-- implement 3rd party authentication
+- implement Swagger based Console for API experimentation
 - replace role authorization store
+- implement DCAT
 
 #### 1.7
-- implement Swagger based Console for API experimentation
+- map preview
+- update schema
+- move from sectors to subjects
+- include layernames in schema and UI
+
+#### 1.8
+- implement 3rd party authentication
 - establish high-availability
-- implement DCAT
