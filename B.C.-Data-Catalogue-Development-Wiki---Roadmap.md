@@ -33,7 +33,7 @@ Issues move through the following states:
 - determine if timing of organization views and record updates remain for editors
 - investigate potential to merge record schema / use scheming
 
-#### 1.5.2
+#### 1.5.3
 - resolve issue with Google Analytics recording
 - resolve issue with mult-language availability - remove to prevent indexing by bots
 - minor change to UI for lineage and purpose 
