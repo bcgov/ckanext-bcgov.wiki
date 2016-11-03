@@ -40,6 +40,7 @@ Issues move through the following states:
 - remove not used fields in apps and webservice schema
 - resolve unable to add new organizations
 - modify ini to support grid_view resource_view
+- resolve issue with editors removed from an organization continuing to receive email
 
 #### 1.6
 - implement integrated geographic data extraction into UI - OFI
