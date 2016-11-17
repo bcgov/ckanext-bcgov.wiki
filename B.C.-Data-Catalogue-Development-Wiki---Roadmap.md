@@ -46,13 +46,13 @@ Issues move through the following states:
 - implement integrated geographic data extraction into UI - OFI
 - implement Swagger based Console for API experimentation 
 - create dashboard to show organizations an editor has access to
-- implement DCAT
 
 #### 1.7
-- map preview
-- update schema
-- move from sectors to subjects
-- include layernames in schema and UI
+- map preview update
+- update schema to include additional elements
+- move from sectors to subjects taxonomy
+- include cartographic layernames in schema and UI
+- implement DCAT
 
 #### 1.8
 - implement 3rd party authentication
