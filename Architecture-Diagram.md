@@ -1,1 +1,1 @@
-[Architecture Diagram](http://webapps.bcgov/guide/edc/architecture-diagram/)
+[Architecture Diagram *restricted access*](http://webapps.bcgov/guide/edc/architecture-diagram/)
