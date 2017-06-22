@@ -13,6 +13,12 @@ Issues move through the following states:
 
 
 ## Versions / Milestones
+#### 1.06:
+- added a permalink feature at the top of each package to easily reference the immutable Unique Identifier.
+- made the data lineage field visible.
+- removed the redundant Database ObjectName field from the Additional Information section.
+- removed the ISO standard classification tag from the tabular dataset package types.
+
 #### 1.3:
 - implement 2.3.4
 - update page header/footer
