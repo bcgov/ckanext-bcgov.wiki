@@ -42,6 +42,10 @@ Issues move through the following states:
 - modify ini to support grid_view resource_view
 - resolve issue with editors removed from an organization continuing to receive email
 
+#### 1.6.3
+- fixed recline map background 
+- fixed problems with OFI record creation and deletion
+
 #### 1.6
 - implement integrated geographic data extraction into UI - OFI
 - implement Swagger based Console for API experimentation 
