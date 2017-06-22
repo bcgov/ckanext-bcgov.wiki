@@ -14,7 +14,7 @@ Issues move through the following states:
 
 ## Versions / Milestones
 January 1, 2015
-Retired the Geographic Data Discovery Service. All the metadata previously found in that service is now in the B.C. Data Catalogue.
+- Retired the Geographic Data Discovery Service. All the metadata previously found in that service is now in the B.C. Data Catalogue.
 
 #### 1.06:
 - added a permalink feature at the top of each package to easily reference the immutable Unique Identifier.
