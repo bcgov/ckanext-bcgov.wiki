@@ -47,6 +47,11 @@ Issues move through the following states:
 - implement Swagger based Console for API experimentation 
 - create dashboard to show organizations an editor has access to
 
+#### 1.6.5
+- made it easier for editors to create geographic records by allowing draft records to be saved without any resources. These draft records are now viewable to all branch editors. Once BCGW resources have been configured for downloaded they can be added.
+- general cleanup of the UI for geographic records
+- markdown now works on ‘Data Quality’, ‘lineage’ and ‘Purpose’ fields
+
 #### 1.7
 - map preview update
 - update schema to include additional elements
