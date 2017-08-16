@@ -5,7 +5,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 
 | description |
 | ----------- |
-|[UX/UI study of editors and data users -> update UI](#UX/UI study of editors and data users -> update UI)|
+|[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 
 # UX/UI study of editors and data users -> update UI 
 
