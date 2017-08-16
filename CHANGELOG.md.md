@@ -33,48 +33,76 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 -- links to the Order Fulfillment Interface (OFI) for each resouce type is now a button click.
 
 ## 1.6.4 - 2017-08-16
-### Changed
+### Added
 - implement integrated Geographic data extraction into UI - OFI
 - implement Swagger based Console for API experimentation 
 - create dashboard to show organizations an editor has access to
+
 ## 1.6.3 - 2017-08-16
-- fixed recline map background 
-- fixed problems with OFI record creation and deletion
-## 1.5.3 - 2017-08016
+### Fixed
+- recline map background 
+- problems with OFI record creation and deletion
+
+## 1.5.3 - 2017-08-16
+### Fixed
 - resolve issue with Google Analytics recording
 - resolve issue with mult-language availability - remove to prevent indexing by bots
-- minor change to UI for lineage and purpose 
-- remove not used fields in apps and webservice schema
 - resolve unable to add new organizations
-- modify ini to support grid_view resource_view
 - resolve issue with editors removed from an organization continuing to receive email
 
-#### 1.5
+### Changed
+- minor change to UI for lineage and purpose 
+- modify ini to support grid_view resource_view
+
+### Removed
+- remove not used fields in apps and webservice schema
+
+## 1.5 - 2017-08-16
+### Added
 - include information on date of update and filesize for filestore resources
+
+### Changed
 - determine if issues with DataPusher/DataStore and latency remain
 - determine if timing of organization views and record updates remain for editors
 - investigate potential to merge record schema / use scheming
 
-#### 1.4
-- confirm functions of OFI API will work for DWDS interface
+## 1.4 - 2017-08-16
+### Changed
 - upgrade to CKAN 2.5.2 
 
-#### 1.3.1:
+### Fixed
+- confirm functions of OFI API will work for DWDS interface
+
+## 1.3.1 - 2017-06-16
+### Fixed
 - hotfix to deal with MapQuest maptiles change in service
 
-#### 1.3:
+## 1.3 - 2017-06-16
+### Changed
 - implement 2.3.4
 - update page header/footer
-- fix Google Analytics
-- investigate timing associated with less privileged roles
-- purge ghost users
 
-#### 1.06:
+### Fixed
+- fix Google Analytics
+
+### Removed
+- purge ghost users
+- investigate timing associated with less privileged roles
+
+## 1.0.6
+### Added
 - added a permalink feature at the top of each package to easily reference the immutable Unique Identifier.
+
+### Changed
 - made the data lineage field visible.
+
+### Removed
 - removed the redundant Database ObjectName field from the Additional Information section.
 - removed the ISO standard classification tag from the tabular dataset package types.
 
-## Versions / Milestones
-January 1, 2015
-- Retired the Geographic Data Discovery Service. All the metadata previously found in that service is now in the B.C. Data Catalogue.
+## 0.0 - 2015-01-01
+### Added
+- All the metadata previously found in the Geographic Data Discovery Service is now in the B.C. Data Catalogue.
+
+### Removed
+- Retired the Geographic Data Discovery Service. 
