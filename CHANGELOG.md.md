@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## Released
 
-## 1.6.5 - 2017-08-16
+## 1.6.5 - 2017-06-12
 ### Fixed
 - MarkDown syntax works in `Data Quality`, `Lineage`, and `Purpose` fields
 ### Changed
@@ -40,12 +40,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - implement Swagger based Console for API experimentation 
 - create dashboard to show organizations an editor has access to
 
-## 1.6.3 - 2017-08-16
+## 1.6.3 - 2017-03-21
 ### Fixed
 - recline map background 
 - problems with OFI record creation and deletion
 
-## 1.5.3 - 2017-08-16
+## 1.5.3 - 2016-11-03
 ### Fixed
 - resolve issue with Google Analytics recording
 - resolve issue with mult-language availability - remove to prevent indexing by bots
@@ -59,7 +59,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - remove not used fields in apps and webservice schema
 
-## 1.5 - 2017-08-16
+## 1.5.1 - 2016-09-20
 ### Added
 - include information on date of update and filesize for filestore resources
 
@@ -68,18 +68,18 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - determine if timing of organization views and record updates remain for editors
 - investigate potential to merge record schema / use scheming
 
-## 1.4 - 2017-08-16
+## 1.4.0 - 2016-08-13
 ### Changed
 - upgrade to CKAN 2.5.2 
 
 ### Fixed
 - confirm functions of OFI API will work for DWDS interface
 
-## 1.3.1 - 2017-06-16
+## 1.3.1 - 2016-02-14
 ### Fixed
 - hotfix to deal with MapQuest maptiles change in service
 
-## 1.3 - 2017-06-16
+## 1.3.0 - 2016-07-12
 ### Changed
 - implement 2.3.4
 - update page header/footer
