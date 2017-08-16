@@ -34,7 +34,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 -- draft records are view able to all branch editors
 -- links to the Order Fulfillment Interface (OFI) for each resouce type is now a button click.
 
-## 1.6.4 - 2017-08-16
+## 1.6.4 - 2017-0?-??
 ### Added
 - implement integrated Geographic data extraction into UI - OFI
 - implement Swagger based Console for API experimentation 
@@ -91,7 +91,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - purge ghost users
 - investigate timing associated with less privileged roles
 
-## 1.0.6
+## 1.0.6 - 201?-??-??
 ### Added
 - added a permalink feature at the top of each package to easily reference the immutable Unique Identifier.
 
