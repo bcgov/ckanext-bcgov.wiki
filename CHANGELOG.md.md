@@ -22,6 +22,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Turn of KML preview for resources.
 - Remove the URL link on Geographic Record Resources
 
+## Released
+
 ## 1.6.5 - 2017-08-16
 ### Fixed
 - MarkDown syntax works in `Data Quality`, `Lineage`, and `Purpose` fields
