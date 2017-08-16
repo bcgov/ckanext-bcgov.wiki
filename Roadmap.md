@@ -11,7 +11,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[back-office work  - adopt new version, fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
-|[Implement subject categories and drop sector classification](#Implement subject categories and drop sector classification)|
+|[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search](#Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search)|
 |[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#Setup DCAT service to simplify interoperation with other catalogues - like Canada)|
 |[Remove unused Disqus extension](#Remove unused Disqus extension)|
