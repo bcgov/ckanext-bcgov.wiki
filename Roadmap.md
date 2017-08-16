@@ -13,7 +13,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search](#implement-table-schema-httpspecsfrictionlessdataiotable-schema-and-field-search)|
-|[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#Setup DCAT service to simplify interoperation with other catalogues - like Canada)|
+|[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#setup-dcat-service-to-simplify-interoperation-with-other-catalogues---like-canada)|
 |[Remove unused Disqus extension](#Remove unused Disqus extension)|
 |[Add Schema.org classification - to improve findability](#Add Schema.org classification - to improve findability)|
 
