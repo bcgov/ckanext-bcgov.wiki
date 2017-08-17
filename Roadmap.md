@@ -5,7 +5,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 
 | RoadMap descriptions |
 | ----------- |
-|[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
+|[Upgrade BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#upgrade-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
@@ -25,7 +25,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
 
 
-# Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
+# Upgrade BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
 
 This is "in progress".  
 The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
