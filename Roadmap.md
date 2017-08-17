@@ -5,11 +5,11 @@ _I'm slamming my ideas down very quickly and roughly here._
 
 | RoadMap descriptions |
 | ----------- |
+|[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
-|[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
@@ -19,6 +19,12 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#setup-dcat-service-to-simplify-interoperation-with-other-catalogues---like-canada)|
 |[Remove unused Disqus extension](#remove-unused-disqus-extension)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
+
+
+# Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
+
+This is "in progress".  
+The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
 
 # UX/UI study of editors and data users -> update UI 
 
@@ -53,11 +59,6 @@ I'm not attached to what stack we use.  I see a gap.  We need to be better infor
 
 The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
 More detail needed here.
-
-# Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
-
-This is "in progress".  
-The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
 
 # Back-office work  - adopt new version, fix bugs, use scheming, high availability
 
