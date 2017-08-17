@@ -69,6 +69,7 @@ Improvement of UI/UX on Metadata Record View and Resource View.
 
 # Data Currency and Activeness Tooling
 
+Design and build integrated services which collect and present operational intelligence on data currency and activeness.
 Work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
 
 This is potential large.  many system write logs.  I have an idea:
