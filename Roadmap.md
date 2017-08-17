@@ -10,6 +10,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
 |[Data Currency and Activeness Tooling](#data-currency-and-activeness-tooling)|
+|[Interoperability Enhancements](#interoperability-enhancements)|
+|[Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
+|[Interoperability with Authentication Services](#interoperability-with-authentication-services)|
+|[Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
 
 | bubba |
 | ----- |
@@ -79,6 +83,12 @@ This is potential large.  many system write logs.  I have an idea:
 * create visualization with Elk.
 
 I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
+
+# Interoperability Enhancements
+
+## Interoperability with other Catalogues
+## Interoperability with Authentication Services
+## Integration improvements with internal Data BC Service
 
 # UX/UI study of editors and data users -> update UI 
 
