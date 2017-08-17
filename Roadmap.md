@@ -9,6 +9,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
+|[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgov--ckan-base-on-ckan-2.4.5-to-ckan-2.7)|
 |[back-office work  - adopt new version, fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
@@ -50,6 +51,10 @@ I'm not attached to what stack we use.  I see a gap.  We need to be better infor
 
 The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
 More detail needed here.
+
+# Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
+
+more detail needed.
 
 # back-office work  - adopt new version, fix bugs, use scheming, high availability
 
