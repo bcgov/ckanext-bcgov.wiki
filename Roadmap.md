@@ -10,10 +10,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
 |[Data Currency and Activeness Tooling](#data-currency-and-activeness-tooling)|
-|# [Interoperability Enhancements](#interoperability-enhancements)|
-|## [Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
-|[Interoperability with Authentication Services](#interoperability-with-authentication-services)|
-|[Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
+|[Interoperability Enhancements](#interoperability-enhancements)|
+|[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
+|[* Interoperability with Authentication Services](#interoperability-with-authentication-services)|
+|[* Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
 
 | bubba |
 | ----- |
