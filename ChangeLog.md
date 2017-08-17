@@ -6,7 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## Unreleased
 
-## 1.6.6 - 2017-08-16
+## 1.7.0 - 2017-08-31
+### Added
+- Implement Scheming extension [ckanext-scheming]() : Investigating
+- Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7 : In progress
+
+## 1.6.6 - 2017-08-??
 ### Changed
 - OFI orders for entire province no longer send a bounding box.
 - Upgraded to latest patch of CKAN
