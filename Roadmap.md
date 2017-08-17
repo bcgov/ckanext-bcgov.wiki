@@ -118,8 +118,10 @@ The previous Download Service called the Data Warehouse Download Service (DWDS) 
 The interface and user experience was too jarring: 
 * users would be abruptly be taken to another drastically different application 
 * the use had already clicked the `download` link yet they were taken to an application where they needed to "press a bunch of buttons" further, in order to download what they want.
+
 There is a project in progress to replace the DWDS interface.
 DWDS now has an API.
+
 There are two tools available to replace the old DWDS interface.
 * Modal Order Widget (MOW), also called the Order Fulfillment Interface (OFI)
 * Persistent Order Widget (POW)
