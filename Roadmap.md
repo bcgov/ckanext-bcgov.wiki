@@ -18,7 +18,7 @@
 |[Editor Tools Enhancements](#editor-tools-enhancements)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
-|[Undertake a UX/UI study of editors and data users](#undertake-a-uxui-study-of-editors-and-data-users)|
+|[UX/UI study of editors and data users](#uxui-study-of-editors-and-data-users)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 |[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
@@ -134,7 +134,7 @@ Remove unused Disqus extension
 
 more detail needed.
 
-# Undertake a UX/UI study of editors and data users 
+# UX/UI study of editors and data users 
 
 We need to perform an assessment of the user experience.
 I hypothesize that we have 4 groups of users:
