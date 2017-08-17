@@ -31,9 +31,11 @@ The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.
 
 ### The search feature can be improved.
 * additions to search facets
-* Did you mean (DYM) and People interested in this data set were also interested in...
+* _Did you mean_ (DYM) and _People interested in this data set were also interested in..._ features.
 * present a report to custodians "your data was found by people using (_this list of terms_ )"
 * other improvements
+
+[ckanext-discovery](https://github.com/stadt-karlsruhe/ckanext-discovery) may be a good candidate to add to our installation.
 
 ### Find-ability can be improved also.
 * Solr, the underlying search engine, can be configured with loglevel `INFO`.  With this log level every query is logged with metrics such as, response time, number of documents examined, number of successful hist.  It is a standard practice to collect this information for analysis.  With this information we can _"learn what people are finding"_  and more importantly _"what they are not finding"_ (which queries Zero results)
