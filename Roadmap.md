@@ -23,7 +23,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
-|[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
+|[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
 
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
@@ -169,6 +169,6 @@ more detail needed.
 
 more detail needed.
 
-# Add Schema.org classification - to improve findability
+# Add Schema.org classification - to improve find-ability
 
 more detail needed.
