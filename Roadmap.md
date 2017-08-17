@@ -8,6 +8,8 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 
+| bubba |
+| ----- |
 |[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
