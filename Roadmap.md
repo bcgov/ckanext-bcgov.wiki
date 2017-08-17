@@ -17,10 +17,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Editor Tools Enhancements](#editor-tools-enhancements)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
+|[Undertake a UX/UI study of editors and data users](#undertake-a-uxui-study-of-editors-and-data-users)|
 
 | bubba |
 | ----- |
-|[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
@@ -136,7 +136,7 @@ Remove unused Disqus extension
 
 more detail needed.
 
-# UX/UI study of editors and data users -> update UI 
+# Undertake a UX/UI study of editors and data users 
 
 We need to perform an assessment of the user experience.
 I hypothesize that we have 4 groups of users:
