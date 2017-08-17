@@ -6,12 +6,13 @@ _I'm slamming my ideas down very quickly and roughly here._
 | RoadMap descriptions |
 | ----------- |
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
+|[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
+
 |[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
-|[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
@@ -25,6 +26,18 @@ _I'm slamming my ideas down very quickly and roughly here._
 
 This is "in progress".  
 The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
+
+# Data Search Enhancements and Find-ability enhancements
+
+### The search feature can be improved.
+* additions to search facets
+* Did you mean (DYM) and People interested in this data set were also interested in...
+* present a report to custodians "your data was found by people using (_this list of terms_ )"
+* other improvements
+
+### Find-ability can be improved also.
+* Solr, the underlying search engine, can be configured with loglevel `INFO`.  With this log level every query is logged with metrics such as, response time, number of documents examined, number of successful hist.  It is a standard practice to collect this information for analysis.  With this information we can learn "learn what people are finding"  and more importantly "what they are not finding" (which queries Zero results)
+Tooling to collect, and analyzed query metrics can be used to improve findability.  It can be used to inform custodians on what 
 
 # UX/UI study of editors and data users -> update UI 
 
@@ -61,10 +74,6 @@ The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from 
 More detail needed here.
 
 # Back-office work  - adopt new version, fix bugs, use scheming, high availability
-
-more detail needed.
-
-# Data Search Enhancements and Find-ability enhancements
 
 more detail needed.
 
