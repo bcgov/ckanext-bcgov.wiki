@@ -18,10 +18,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
 |[Undertake a UX/UI study of editors and data users](#undertake-a-uxui-study-of-editors-and-data-users)|
+|[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 
 | bubba |
 | ----- |
-|[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
@@ -149,7 +149,7 @@ I hypothesize that we have 4 groups of users:
 * Hackathons - be prepared and gather info when our data is being used.
 * solicit is from users - reach out - gather a list of recently logged in users, contact them, call them.
 
-# review existing extensions for utility and application to BCDC
+# Perform an environmental review of existing extensions for utility and application to BCDC
 
 This can be done as an in-house exercise.  
 * create a script for people to follow
