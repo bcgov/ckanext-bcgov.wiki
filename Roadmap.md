@@ -9,12 +9,12 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
+|[Data Currency and Activeness Tooling](#data-currency-and-activeness-tooling)|
 
 | bubba |
 | ----- |
 |[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
-|[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
@@ -67,6 +67,18 @@ Improvement of UI/UX on Metadata Record View and Resource View.
 * specific resource information for specific types of resources,
 * removal or de-emphasis of some presented information
 
+# Data Currency and Activeness Tooling
+
+work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
+
+This is potential large.  many system write logs.  I have an idea:
+* collect logs, unstructured time series data, 
+* transform it into structured data (with Logstash or some other tool),
+* load it into some nosql system - i'm thinking ElasticSearch
+* create visualization with Elk.
+
+I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
+
 # UX/UI study of editors and data users -> update UI 
 
 We need to perform an assessment of the user experience.
@@ -85,16 +97,6 @@ I hypothesize that we have 4 groups of users:
 This can be done as an in-house exercise.  
 * create a script for people to follow
 * standardize the method of collection - past into a shared spread sheet?  some method of compiling the results.
-
-# work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
-
-This is potential large.  many system write logs.  I have an idea:
-* collect logs, unstructured time series data, 
-* transform it into structured data (with Logstash or some other tool),
-* load it into some nosql system - i'm thinking ElasticSearch
-* create visualization with Elk.
-
-I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
 
 # Include map layernames / business field names in catalogue  
 
