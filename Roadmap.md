@@ -43,7 +43,7 @@ The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.
 and keywords to improve find-ability.
   * with analysis we can tune queries: boost values of certain components of the query to return better quality results 
 
-[ckanext-discovery](https://github.com/stadt-karlsruhe/ckanext-discovery) may be a good candidate to add to our installation.
+### [ckanext-discovery](https://github.com/stadt-karlsruhe/ckanext-discovery) may be a good candidate to add to our installation.
 This extension provides multiple plugins that make it easier for your users to discover your data:
 
 * [search_suggestions](https://github.com/stadt-karlsruhe/ckanext-discovery#search-suggestions): Provides real-time search suggestions in a drop-down box
