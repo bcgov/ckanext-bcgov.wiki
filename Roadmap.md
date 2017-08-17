@@ -36,11 +36,11 @@ The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.
 * other improvements
 
 ### Find-ability can be improved also.
-* Solr, the underlying search engine, can be configured with loglevel `INFO`.  With this log level every query is logged with metrics such as, response time, number of documents examined, number of successful hist.  It is a standard practice to collect this information for analysis.  With this information we can learn "learn what people are finding"  and more importantly "what they are not finding" (which queries Zero results)
+* Solr, the underlying search engine, can be configured with loglevel `INFO`.  With this log level every query is logged with metrics such as, response time, number of documents examined, number of successful hist.  It is a standard practice to collect this information for analysis.  With this information we can "learn what people are finding"  and more importantly "what they are not finding" (which queries Zero results)
 * Tooling to collect, and analyzed query metrics can be used to improve find-ability.
-** It can be used to inform custodians on what terms were used to find their data
-** with analysis we can learn common terms that miss, determine what they should correspond to, add these as aliases keywords to improve find-ability.
-** with analysis we can tune queries: boost values of certain components of the query to return better quality results 
+  * It can be used to inform custodians on what terms were used to find their data
+  * with analysis we can learn common terms that miss, determine what they should correspond to, add these as aliases keywords to improve find-ability.
+  * with analysis we can tune queries: boost values of certain components of the query to return better quality results 
 
 # UX/UI study of editors and data users -> update UI 
 
