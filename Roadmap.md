@@ -10,7 +10,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
-|[back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
+|[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
@@ -57,7 +57,7 @@ More detail needed here.
 
 more detail needed.
 
-# back-office work  - adopt new version, fix bugs, use scheming, high availability
+# Back-office work  - adopt new version, fix bugs, use scheming, high availability
 
 more detail needed.
 
