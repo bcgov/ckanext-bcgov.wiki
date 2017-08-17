@@ -19,10 +19,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Commenting System Replacement](#commenting-system-replacement)|
 |[Undertake a UX/UI study of editors and data users](#undertake-a-uxui-study-of-editors-and-data-users)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
+|[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 
 | bubba |
 | ----- |
-|[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
