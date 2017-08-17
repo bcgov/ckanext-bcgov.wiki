@@ -14,6 +14,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
 |[* Interoperability with Authentication Services](#interoperability-with-authentication-services)|
 |[* Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
+|[Editor Tools Enhancements](#editor-tools-enhancements)|
 
 | bubba |
 | ----- |
@@ -103,6 +104,12 @@ Integrate with
 * DataBC Mashup Framework (a dataset combination and Web mapping tool developed by the Ministry), 
 * the BC Geographic Warehouse (an Oracle repository of BC Government spatial datasets), 
 * and provisioning of CSW.
+
+# Editor Tools Enhancements
+Authoring (Metadata Management) enhancements:
+* addition of validation,
+* auto-completion, and 
+* UI/UX improvements
 
 # UX/UI study of editors and data users -> update UI 
 
