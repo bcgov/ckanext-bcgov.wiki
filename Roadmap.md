@@ -5,7 +5,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 
 | RoadMap descriptions |
 | ----------- |
-|* [UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
+|[UX/UI study of editors and data users -> update UI](#uxui-study-of-editors-and-data-users---update-ui)|
 |[review existing extensions for utility and application to BCDC](#review-existing-extensions-for-utility-and-application-to-bcdc)|
 |[work with infrastructure / DA on a service to log and share data currency and update info via the catalogue](#work-with-infrastructure--da-on-a-service-to-log-and-share-data-currency-and-update-info-via-the-catalogue)|
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
