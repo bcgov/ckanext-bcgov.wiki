@@ -55,8 +55,8 @@ This extension provides multiple plugins that make it easier for your users to d
 
 # Metadata Schema modifications
 
-Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search.
-Implement [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
+* Implement [Table Schema](http://specs.frictionlessdata.io/table-schema/) and field search.
+* Implement [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
 more detail needed.
 
 # UX/UI study of editors and data users -> update UI 
