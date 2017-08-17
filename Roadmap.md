@@ -29,7 +29,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
 
 
-# Upgrade BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
+# Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
 This is "in progress".  
 The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
