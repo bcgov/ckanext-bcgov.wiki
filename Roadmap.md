@@ -12,6 +12,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
+|[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search](#implement-table-schema-httpspecsfrictionlessdataiotable-schema-and-field-search)|
@@ -62,6 +63,10 @@ more detail needed.
 more detail needed.
 
 # Data Search Enhancements and Find-ability enhancements
+
+more detail needed.
+
+# Build integrated services for operational intelligence collection and presentation
 
 more detail needed.
 
