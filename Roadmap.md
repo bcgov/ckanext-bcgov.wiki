@@ -69,7 +69,7 @@ Improvement of UI/UX on Metadata Record View and Resource View.
 
 # Data Currency and Activeness Tooling
 
-work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
+Work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
 
 This is potential large.  many system write logs.  I have an idea:
 * collect logs, unstructured time series data, 
