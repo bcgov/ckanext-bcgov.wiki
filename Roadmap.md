@@ -15,6 +15,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[* Interoperability with Authentication Services](#interoperability-with-authentication-services)|
 |[* Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
 |[Editor Tools Enhancements](#editor-tools-enhancements)|
+|[Dataset Download Enhancements](#dataset-download-enhancements)|
 
 | bubba |
 | ----- |
@@ -110,6 +111,25 @@ Authoring (Metadata Management) enhancements:
 * addition of validation,
 * auto-completion, and 
 * UI/UX improvements
+
+# Dataset Download Enhancements
+
+The previous Download Service called the Data Warehouse Download Service (DWDS) was a distinct system from the Catalogue.
+The interface and user experience was too jarring: 
+* users would be abruptly be taken to another drastically different application 
+* the use had already clicked the `download` link yet they were taken to an application where they needed to "press a bunch of buttons" further, in order to download what they want.
+There is a project in progress to replace the DWDS interface.
+DWDS now has an API.
+There are two tools available to replace the old DWDS interface.
+* Modal Order Widget (MOW), also called the Order Fulfillment Interface (OFI)
+* Persistent Order Widget (POW)
+
+* The MOW is called from the catalogue.  The catalogue metadata records contain Object Names and not Layer Names.
+* The MOW/OFI uses Object Names to initiate order through the DWDS API.
+* The POW us called from iMap.  iMap works with Layers fundamentally, and passes layer ids to the POW.
+* the POW uses Layer Names/IDs to determine the underlying data requested for the order.
+
+We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
 # UX/UI study of editors and data users -> update UI 
 
