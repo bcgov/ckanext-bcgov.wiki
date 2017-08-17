@@ -8,6 +8,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Metadata Schema modifications](#metadata-schema-modifications)|
+|[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
 
 | bubba |
 | ----- |
@@ -58,6 +59,13 @@ This extension provides multiple plugins that make it easier for your users to d
 * Implement [Table Schema](http://specs.frictionlessdata.io/table-schema/) and field search.
 * Implement [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
 more detail needed.
+
+# Metadata Record and resource view enhancements
+
+Improvement of UI/UX on Metadata Record View and Resource View.
+* additions of links to external services (WMS, etc.),
+* specific resource information for specific types of resources,
+* removal or de-emphasis of some presented information
 
 # UX/UI study of editors and data users -> update UI 
 
