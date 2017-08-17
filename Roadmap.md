@@ -56,7 +56,8 @@ More detail needed here.
 
 # Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
 
-more detail needed.
+This is "in progress".  
+The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
 
 # Back-office work  - adopt new version, fix bugs, use scheming, high availability
 
