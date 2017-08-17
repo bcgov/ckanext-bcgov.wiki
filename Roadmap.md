@@ -7,6 +7,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 | ----------- |
 |[Update BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7](#update-bcgovckan-based-on-ckan-254-to-ckan-27)|
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
+|[Metadata Schema modifications](#metadata-schema-modifications)|
 
 | bubba |
 | ----- |
@@ -18,7 +19,6 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
-|[Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search](#implement-table-schema-httpspecsfrictionlessdataiotable-schema-and-field-search)|
 |[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#setup-dcat-service-to-simplify-interoperation-with-other-catalogues---like-canada)|
 |[Remove unused Disqus extension](#remove-unused-disqus-extension)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
@@ -53,6 +53,10 @@ This extension provides multiple plugins that make it easier for your users to d
 * [solr_query_config](https://github.com/stadt-karlsruhe/ckanext-discovery#solr-query-config): Allows you to easily override the parameters that CKAN passes to Solr
 * [tag_cloud](https://github.com/stadt-karlsruhe/ckanext-discovery#tag-cloud): Replaces the list of frequent tags on the home page with a tag cloud that shows the most popular tags scaled according to their popularity
 
+# Metadata Schema modifications
+
+Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search
+more detail needed.
 
 # UX/UI study of editors and data users -> update UI 
 
@@ -83,7 +87,7 @@ This is potential large.  many system write logs.  I have an idea:
 
 I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
 
-# include map layernames / business field names in catalogue  
+# Include map layernames / business field names in catalogue  
 
 The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
 More detail needed here.
@@ -101,10 +105,6 @@ more detail needed.
 more detail needed.
 
 # Implement subject categories and drop sector classification
-
-more detail needed.
-
-# Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search
 
 more detail needed.
 
