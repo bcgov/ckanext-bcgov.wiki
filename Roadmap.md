@@ -1,5 +1,4 @@
-# !!! Work in Progress !!!
-_I'm slamming my ideas down very quickly and roughly here._
+# _!!! Work in Progress !!!_
 
 ***
 
