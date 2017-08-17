@@ -22,9 +22,6 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
-
-| bubba |
-| ----- |
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
 
