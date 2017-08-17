@@ -16,6 +16,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[* Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
 |[Editor Tools Enhancements](#editor-tools-enhancements)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
+|[Commenting System Replacement](#commenting-system-replacement)|
 
 | bubba |
 | ----- |
@@ -26,7 +27,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
-|[Commenting System Replacement](#commenting-system-replacement)|
+
 
 # Upgrade BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
 
