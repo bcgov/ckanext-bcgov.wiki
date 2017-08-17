@@ -20,10 +20,10 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Undertake a UX/UI study of editors and data users](#undertake-a-uxui-study-of-editors-and-data-users)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 |[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
+|[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
 
 | bubba |
 | ----- |
-|[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
@@ -160,7 +160,7 @@ This can be done as an in-house exercise.
 The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
 More detail needed here.
 
-# Back-office work  - adopt new version, fix bugs, use scheming, high availability
+# Position the Catalogue for high availability and Cloud readiness
 
 more detail needed.
 
