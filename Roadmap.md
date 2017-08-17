@@ -15,7 +15,7 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[Implement Table Schema http://specs.frictionlessdata.io/table-schema/ and field search](#implement-table-schema-httpspecsfrictionlessdataiotable-schema-and-field-search)|
 |[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#setup-dcat-service-to-simplify-interoperation-with-other-catalogues---like-canada)|
 |[Remove unused Disqus extension](#remove-unused-disqus-extension)|
-|[Add Schema.org classification - to improve findability](#Add Schema.org classification - to improve findability)|
+|[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
 
 # UX/UI study of editors and data users -> update UI 
 
