@@ -87,8 +87,22 @@ I'm not attached to what stack we use.  I see a gap.  We need to be better infor
 # Interoperability Enhancements
 
 ## Interoperability with other Catalogues
+
+Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
+
 ## Interoperability with Authentication Services
+Integrate with
+* BCEID
+* 3rd party authentication services such as Facebook, Google, AWS IAM, Twitter, GitHub, Instagram.
+
 ## Integration improvements with internal Data BC Service
+* SDE, 
+* ArcMap, 
+* iMapBC (a layer visualization tool developed by the Ministry), 
+* Hectares BC (a Web-accessible geographic analysis tool developed by the Ministry), 
+* DataBC Mashup Framework (a dataset combination and Web mapping tool developed by the Ministry), 
+* the BC Geographic Warehouse (an Oracle repository of BC Government spatial datasets), 
+* and provisioning of CSW.
 
 # UX/UI study of editors and data users -> update UI 
 
