@@ -24,12 +24,9 @@ _I'm slamming my ideas down very quickly and roughly here._
 |[include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
 |[Back-office work - fix bugs, use scheming, high availability](#back-office-work----adopt-new-version-fix-bugs-use-scheming-high-availability)|
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
-|[implement support for BCEID and 3rd party authentication](#implement-support-for-bceid-and-3rd-party-authentication)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
-|[Setup DCAT service to simplify interoperation with other catalogues - like Canada](#setup-dcat-service-to-simplify-interoperation-with-other-catalogues---like-canada)|
-|[Remove unused Disqus extension](#remove-unused-disqus-extension)|
 |[Add Schema.org classification - to improve findability](#add-schemaorg-classification---to-improve-findability)|
-
+|[Commenting System Replacement](#commenting-system-replacement)|
 
 # Upgrade BCGOV/CKAN based on CKAN 2.5.4 to CKAN 2.7
 
@@ -133,6 +130,11 @@ There are two tools available to replace the old DWDS interface.
 
 We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
+# Commenting System Replacement
+Remove unused Disqus extension
+
+more detail needed.
+
 # UX/UI study of editors and data users -> update UI 
 
 We need to perform an assessment of the user experience.
@@ -165,19 +167,7 @@ more detail needed.
 
 more detail needed.
 
-# implement support for BCEID and 3rd party authentication
-
-more detail needed.
-
 # Implement subject categories and drop sector classification
-
-more detail needed.
-
-# Setup DCAT service to simplify interoperation with other catalogues - like Canada
-
-more detail needed.
-
-# Remove unused Disqus extension
 
 more detail needed.
 
