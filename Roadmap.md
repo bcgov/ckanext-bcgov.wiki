@@ -231,7 +231,7 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 - As DataBC we now have to categorize data that is outside of the original classification categories (Subjects have been added to _ad hoc_)
 - We are encountering issues with the existing classification system in the BCGW.
 
-## This impacts:
+### Impact to BCGW:
 - How do we categorized data that is outside the current category classification?
 - iMap – the current categories are used in the layer picker (which you add a layer)
 - ArcMap – the layer library also uses the current categories.
