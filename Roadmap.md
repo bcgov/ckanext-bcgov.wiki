@@ -215,24 +215,31 @@ BCGOV web content taxonomy - has 15 subjects - was based on the Canadian federal
 While it may be beneficial to apply BCGov web content subject categories to digital resources for various reasons - and replace Sectors - more investigation of how cross jurisdictional -federated search with Canada and the other provinces would work is necessary. One simple fix would be to apply duplicate GovCanada subjects  where a BCGov combination subject is present.
 
 ## Catalogue Story
-Metadata records are group into Sectors.  We want to use Subject categories instead.  We want to use the same subject categories as used by the Federal government.
-There is an existing ticket for this: https://www.eventbrite.com/e/halloween-pablo-discobar-tickets-37776835532
-And it is in our project roadmap:
+- Metadata records are group into Sectors.  
+- We want to use Subject categories instead - the same subject categories as used by the Federal government.
+- There is an existing ticket for this: [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
+- And it is in our project roadmap: [Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)
+
+### Impact to the Catalogue
+- This may be a barrier to federating with the Government of Canada Catalogue.
+- Other?
 
 ## Data warehouse, BCGW Story
-DataBC evolved from GeoBC.  Data in the BCGW was initially classified from a GeoBC (Dirty ministries) perspective (Do I have that right?).
-The classification hierarchy is documented here:  http://apps.bcgov/standards/dbc/Data_Classification_Hierarchy
-Now as DataBC we have to categorized data that is outside of the original classification categories (Subjects have been added to ad hoc)
-We are encountering issues with the existing classification system in the BCGW.
+- DataBC evolved from GeoBC.  
+- Data in the BCGW was initially classified from a GeoBC (Dirty ministries) perspective (Do I have that right?).
+- The classification hierarchy is documented here:  http://apps.bcgov/standards/dbc/Data_Classification_Hierarchy
+- As DataBC we now have to categorize data that is outside of the original classification categories (Subjects have been added to _ad hoc_)
+- We are encountering issues with the existing classification system in the BCGW.
 
 ## This impacts:
-- iMap – categories in the layer picker (which you add a layer)
-- ArcMap – the layer library
-- MPCM – categories in there ?
+- How do we categorized data the is outside the current category classification?
+- iMap – the current categories are used in the layer picker (which you add a layer)
+- ArcMap – the layer library also uses the current categories.
+- MPCM – _is there an impact?_
 - Old Distribution interface – Melinda pointed out where this is in the old distribution interface.
 - KML?
 - WMS?
-
+- Other?
 
 # Add Schema.org classification - to improve find-ability
 
