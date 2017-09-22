@@ -232,7 +232,7 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 - We are encountering issues with the existing classification system in the BCGW.
 
 ## This impacts:
-- How do we categorized data the is outside the current category classification?
+- How do we categorized data that is outside the current category classification?
 - iMap – the current categories are used in the layer picker (which you add a layer)
 - ArcMap – the layer library also uses the current categories.
 - MPCM – _is there an impact?_
