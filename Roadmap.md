@@ -168,7 +168,71 @@ more detail needed.
 
 # Implement subject categories and drop sector classification
 
-more detail needed.
+There is an existing tick for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
+
+From the Canadian federal government's taxonomy [site](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)  the 19 subjects are:
+- AA Arts, Music, Literature
+- AG Agriculture
+- EC Economics and Industry
+- ET Education and Training
+- FM Form descriptors
+- GV Government and Politics
+- HE Health and Safety
+- HI History and Archaeology
+- IN Information and Communications
+- LB Labour
+- LN Language and Linguistics
+- LW Law
+- MI Military
+- NE Nature and Environment
+- PE Persons
+- PR Processes
+- SO Society and Culture
+- ST Science and Technology
+- TR Transport
+
+These are implemented in the federal [Open Government Portal](http://open.canada.ca/data/en/dataset).
+
+Alberta's open data [portal](https://open.alberta.ca/dataset?_topic_limit=0) has 29 'Topics' instead of Subjects - and they do not match the federal 'Subjects'.
+
+BCGOV web content taxonomy - has 15 subjects - was based on the Canadian federal subjects -  excludes some (Form Descriptors, Military, Persons) and combines others (Arts and History):
+- Agriculture
+- Arts and History
+- Economics and Industry
+- Education and Training
+- Government and Politics
+- Health and Safety
+- Information and Communications
+- Labour
+- Languages
+- Law and Legislation
+- Nature and Environment
+- Processes
+- Science and Technology
+- Society and Culture
+- Transport
+
+While it may be beneficial to apply BCGov web content subject categories to digital resources for various reasons - and replace Sectors - more investigation of how cross jurisdictional -federated search with Canada and the other provinces would work is necessary. One simple fix would be to apply duplicate GovCanada subjects  where a BCGov combination subject is present.
+
+## Catalogue Story
+Metadata records are group into Sectors.  We want to use Subject categories instead.  We want to use the same subject categories as used by the Federal government.
+There is an existing ticket for this: https://www.eventbrite.com/e/halloween-pablo-discobar-tickets-37776835532
+And it is in our project roadmap:
+
+## Data warehouse, BCGW Story
+DataBC evolved from GeoBC.  Data in the BCGW was initially classified from a GeoBC (Dirty ministries) perspective (Do I have that right?).
+The classification hierarchy is documented here:  http://apps.bcgov/standards/dbc/Data_Classification_Hierarchy
+Now as DataBC we have to categorized data that is outside of the original classification categories (Subjects have been added to ad hoc)
+We are encountering issues with the existing classification system in the BCGW.
+
+## This impacts:
+- iMap – categories in the layer picker (which you add a layer)
+- ArcMap – the layer library
+- MPCM – categories in there ?
+- Old Distribution interface – Melinda pointed out where this is in the old distribution interface.
+- KML?
+- WMS?
+
 
 # Add Schema.org classification - to improve find-ability
 
