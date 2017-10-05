@@ -25,6 +25,8 @@
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
+|[Create a single map preview for geographic records](#clean-up-map-preview)|
+
 
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
@@ -242,5 +244,8 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 - Other?
 
 # Add Schema.org classification - to improve find-ability
+
+# Create a single map preview for geographic records
+- we have several map previews for geographic records, which use various map background and don't have legends. We should have one single preview for geographic records
 
 more detail needed.
