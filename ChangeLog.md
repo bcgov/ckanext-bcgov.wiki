@@ -21,8 +21,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - _Implement Scheming extension [ckanext-scheming](https://github.com/ckan/ckanext-scheming) : Investigating_
 - _Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7 : In progress_
-- OFI orders for entire province no longer send a bounding box. (moved to 1.6.6)
-
+- Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6)
 
 ***
 ## Released
@@ -30,13 +29,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## 1.6.6 - 2017-09-28
 ### Changed
-- OFI orders for entire province no longer send a bounding box. (failed) moved to 1.7
+- OFI orders for entire province no longer send a bounding box.
 - Upgraded to latest patch of CKAN - now on v2.5.5
 
 ### Fixed
 - `organization_list_related` correctly parses `organizations` parameter.
 - inconsistencies and problems with `recline_map_view` resolved with cache flush and correct revision of leaflet.
-- Reference to bootstrap CSS resource from OpenLayers resolves correctly. 
+- Reference to bootstrap CSS resource from OpenLayers resolves correctly. (FAIL) moved to 1.7
 - StatsTrack failures resolved : `ckanext-ga-report` using a deprecated metric from google analytics.
 - API console fixed for remote resources
 
