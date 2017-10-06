@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ***
 
-## 1.7.0 - 2017-08-31
+## 1.7.0 - 2017-10-??
 ### To Be Added
 - _Implement Scheming extension [ckanext-scheming](https://github.com/ckan/ckanext-scheming) : Investigating_
 - _Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7 : In progress_
