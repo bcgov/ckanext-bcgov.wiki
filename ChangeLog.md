@@ -21,11 +21,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - _Implement Scheming extension [ckanext-scheming](https://github.com/ckan/ckanext-scheming) : Investigating_
 - _Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7 : In progress_
+- OFI orders for entire province no longer send a bounding box. (moved to 1.6.6)
 
-## 1.6.6 - 2017-08-??
+
+***
+## Released
+***
+
+## 1.6.6 - 2017-09-28
 ### Changed
-- OFI orders for entire province no longer send a bounding box.
-- Upgraded to latest patch of CKAN
+- OFI orders for entire province no longer send a bounding box. (failed) moved to 1.7
+- Upgraded to latest patch of CKAN - now on v2.5.5
 
 ### Fixed
 - `organization_list_related` correctly parses `organizations` parameter.
@@ -37,10 +43,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - Turn of KML preview for resources.
 - Remove the URL link on Geographic Record Resources
-
-***
-## Released
-***
 
 ## 1.6.5 - 2017-06-12
 ### Fixed
