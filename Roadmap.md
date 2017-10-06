@@ -25,7 +25,7 @@
 |[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
-|[Create a single map preview for geographic records](#clean-up-map-preview)|
+|[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
 
 
 
