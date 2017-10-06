@@ -29,7 +29,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ***
 
 [Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
- 
+
+***
 ## 1.6.6 - 2017-09-28
 ### Changed
 - OFI orders for entire province no longer send a bounding box.
