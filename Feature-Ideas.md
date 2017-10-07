@@ -1,3 +1,10 @@
+| contents |
+| -------- |
+| [ckanext-resource-currency-harvester](#ckanext-resource-currency-harvester)|
+| [ckanext-search-results-visualization](#ckanext-search-results-visualization)|
+
+***
+
 # ckanext-resource-currency-harvester
 
 ## purpose summary
