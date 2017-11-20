@@ -170,7 +170,7 @@ more detail needed.
 
 # Implement subject categories and drop sector classification
 
-There is an existing tick for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
+There is an existing ticket for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
 
 From the Canadian federal government's taxonomy [site](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)  the 19 subjects are:
 - AA Arts, Music, Literature
