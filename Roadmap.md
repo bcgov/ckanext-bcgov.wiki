@@ -256,6 +256,12 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 
 # Add Schema.org classification - to improve find-ability
 
+http://schema.org/
+> Schema.org is a collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.
+
+#### Q: What is the purpose of schema.org?
+> Schema.org is a joint effort, in the spirit of sitemaps.org, to improve the web by creating a structured data markup schema supported by major search engines. On-page markup helps search engines understand the information on web pages and provide richer search results. A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure.
+
 # Create a single map preview for geographic records
 - we have several map previews for geographic records, which use various map background and don't have legends. We should have one single preview for geographic records
 
