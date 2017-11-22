@@ -90,6 +90,11 @@ I'm not attached to what stack we use.  I see a gap.  We need to be better infor
 
 Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
 
+### DCAT Data Catalog Vocabulary https://www.w3.org/TR/vocab-dcat/
+> DCAT is an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web. [This document](https://www.w3.org/TR/vocab-dcat/) defines the schema and provides examples for its use.
+
+> By using DCAT to describe datasets in data catalogs, publishers increase discoverability and enable applications easily to consume metadata from multiple catalogs. It further enables decentralized publishing of catalogs and facilitates federated dataset search across sites. Aggregated DCAT metadata can serve as a manifest file to facilitate digital preservation.
+
 ## Interoperability with Authentication Services
 Integrate with
 * BCEID
