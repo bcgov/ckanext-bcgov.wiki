@@ -95,6 +95,8 @@ Integrate with
 * BCEID
 * 3rd party authentication services such as Facebook, Google, AWS IAM, Twitter, GitHub, Instagram.
 
+The motivation for this is to allow other users to access and contribute data.  Potentially municipalities could add data to the catalogue if their users could be authenticated.
+
 ## Integration improvements with internal Data BC Service
 * SDE, 
 * ArcMap, 
