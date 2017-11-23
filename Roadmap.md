@@ -256,6 +256,9 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 
 # Add Schema.org classification - to improve find-ability
 
+From Schema.org
+> Schema.org provides a collection of shared vocabularies webmasters can use to mark up their pages in ways that can be understood by the major search engines: Google, Microsoft, Yandex and Yahoo!
+
 http://schema.org/
 > Schema.org is a collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.
 
