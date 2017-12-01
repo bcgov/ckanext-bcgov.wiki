@@ -52,7 +52,48 @@ This is "in progress".
 
 # Integration of [Friction-less Data](https://frictionlessdata.io)
 
+Frictionless Data shortens the path from data to insight with a collection of specifications and software for the publication, transport, and consumption of data.
 More detail needed here.
+
+> Have you ever been given a CSV and wanted to load it into a DB Table so that you can do queries, visualizations or otherwise analyze it?
+> 
+> You get a CSV:
+> •         it may have some title information, 
+> •         maybe a blank line, 
+> •         maybe some headers, 
+> •         some headers could be missing, 
+> •         finally you have the data.
+>  
+> Looking at the Data:
+> •         the data could have blank lines,
+> •         empty values,
+> •         garbage,
+> •         characters in strange encodings.
+> 
+> To load this file into a DB table you have to 
+> •         look into the CSV and guess at what each column’s type is, 
+> •         guess the columns purpose
+> •         guess the allowed values
+> •         guess character encoding the file has. 
+> For CSVs containing geospatial data you have to: 
+> •         guess what order lat/log or long/lat, 
+> •         coordinate system, 
+> •         projection, 
+> •         time stamp format etc.
+>  
+> Frictionless proposed: 
+> •         every CSV has an accompanying datapackage.json.  
+> •         This is a manifest in a standard, machine readable format (JSON). 
+> •         It uses standardized type taxonomy. 
+> •         It describes every aspect of the accompanying data file.
+>  
+> Together, the datapackage.json and the datafile are usable by tools that provide transformation, validation, and comprehension.
+>  
+> This is about enhancing the usability of data by providing a datapackage.json file.  This file contains type mapping for fields and other properties.
+> This and a number of tools around frictionless level up tabular data & Geospatial:  with the tools data can be easily transformed, verified and more.  Data becomes more usable.
+> For the AMBER project, Greg has an objective for columns that contain identity information: These will be classified using frictionless.  This is so that Identity data will be separated.
+> Also, Greg has the idea that data can be linked across datasets.  These are possible with Frictionless.
+
 
 # Federation
 
