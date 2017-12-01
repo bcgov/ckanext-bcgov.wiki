@@ -74,8 +74,9 @@ More detail needed here.
 > * look into the `CSV` and guess at what each column’s type is
 > * guess the columns purpose
 > * guess the allowed values
-> * guess character encoding the file has  
->For `CSV`s containing Geospatial data you have to: 
+> * guess character encoding the file has 
+> 
+> For `CSV`s containing Geospatial data you have to: 
 > * guess what order lat/log or long/lat, 
 > * coordinate system, 
 > * projection, 
