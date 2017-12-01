@@ -23,14 +23,13 @@ _The following table is an effort to group the work into driving motivations_
 |[* Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
 |[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)|
 |[Asses State of Disqus Integration](#asses-state-of-disqus-integration)|
-|[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
 |[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
 
 | Completed | Description |
 | --------- | ----------- |
-|[Audit CKAN implementations and their adoption of Extensions](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
+|[Audit CKAN implementations and their adoption of Extensions](#audit-ckan-implementations-and-their-adoption-of-extensions)|
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
@@ -97,13 +96,6 @@ Asses:
 * How much effort is it to fix it
 
 more detail needed.
-
-# Audit CKAN implementations and their adoption of Extensions
-Perform an environmental review of existing extensions for utility and application to BCDC
-**DONE**
-This can be done as an in-house exercise.  
-* create a script for people to follow
-* standardize the method of collection - past into a shared spread sheet?  some method of compiling the results.
 
 # Implement subject categories and drop sector classification
 
@@ -198,3 +190,13 @@ From: http://schema.org/docs/faq.html
 - we have several map previews for geographic records, which use various map background and don't have legends. We should have one single preview for geographic records
 
 more detail needed.
+
+****
+**DONE**
+# Audit CKAN implementations and their adoption of Extensions
+Perform an environmental review of existing extensions for utility and application to BCDC
+**DONE**
+This can be done as an in-house exercise.  
+* create a script for people to follow
+* standardize the method of collection - past into a shared spread sheet?  some method of compiling the results.
+
