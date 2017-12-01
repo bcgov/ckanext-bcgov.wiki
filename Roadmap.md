@@ -3,7 +3,7 @@
 # _DRAFT_
 
 ***
-_The following table is an effort to group the work into driving motivations_
+_The following table is an effort to group the work by driving motivations_
 
 | Driving Objectives | Description |
 | ------------------ | ----------- |
