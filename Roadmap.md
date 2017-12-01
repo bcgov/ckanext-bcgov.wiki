@@ -25,7 +25,7 @@ _The following table is an effort to group the work into driving motivations_
 |[Asses State of Disqus Integration](#asses-state-of-disqus-integration)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
-|[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
+|[Create a single map preview for geographic records](#create-a-single-map-preview-for-geographic-records)|
 
 | Completed | Description |
 | --------- | ----------- |
