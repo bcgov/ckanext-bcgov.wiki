@@ -8,7 +8,7 @@ _The following table is an effort to group the work by driving motivations_
 | Driving Objectives | Description |
 | ------------------ | ----------- |
 | Federation | The intention is to _federate_ with CKAN catalogues of the municipality of Surrey, the province of Alberta and The Federal Government.<br>More details: [Federation](#federation)<br>This is motivating the following:<br><ul><li>[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)</li><li>[Integration of ckanext-scheming](#integration-of-ckanext-scheming)</li><li>[Integration of ckanext-dcat](#itegration-of-ckanext-dcat)</li><li>[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)</li></ul>|
-| UI/UX Enhancements | This is a broad objective.  The objective is to look at what our peers are doing, identify what we like and implement it.  This is yet to be fully defined however there are specific bug fixes and low hanging fruit that can be done. <br><ul><li>[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)</li><li>[Asses State of Disqus Integration](#asses-state-of-disqus-integration)</li><li>[Create a single map preview for geographic records](#create-a-single-map-preview-for-geographic-records)</li></ul>|
+| UI/UX Enhancements | This is a broad objective.  The objective is to look at what our peers are doing, identify what we like and implement it.  This is yet to be fully defined however there are specific bug fixes and low hanging fruit that can be done. <br><ul><li>[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)</li><li>[Assess State of Disqus Integration](#assess-state-of-disqus-integration)</li><li>[Create a single map preview for geographic records](#create-a-single-map-preview-for-geographic-records)</li></ul>|
 | Find-ability through search engines | This is adoption of best practices as described on [Schema.org](https://schema.org).<br> > Annotating our pages following recommendations from schema.org will make our metadata more meaningful to search engines and will enhance findability through search engines such as [google.com](google.com), [Bing](bing.com) <br><ul><li>[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)</li><li>[Integration of ckanext-dcat](#itegration-of-ckanext-dcat) This is not just for Federation.</li></ul>|
 | NRS Driven Enhancements |<br><ul><li>[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27) - required to utilized community bug fixes</li><li>[Integration of ckanext-scheming](#integration-of-ckanext-scheming) - required to add new metadata fields</li><li>[Integration of Friction-less Data](#integration-of-friction-less-data) - required for their data annotation needs.</li></ul> |
 
@@ -22,7 +22,7 @@ _The following table is an effort to group the work by driving motivations_
 |[Federation](#federation)|
 |[Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
 |[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)|
-|[Asses State of Disqus Integration](#asses-state-of-disqus-integration)|
+|[Assess State of Disqus Integration](#assess-state-of-disqus-integration)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
 |[Create a single map preview for geographic records](#create-a-single-map-preview-for-geographic-records)|
@@ -177,8 +177,8 @@ There are two tools available to replace the old DWDS interface.
 
 We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
-# Asses state of Disqus integration
-Asses:
+# Assess state of Disqus integration
+Assess:
 * Is the ckanext-bcgov plugin for Disqus broken
 * How much effort is it to fix it
 
