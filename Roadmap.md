@@ -20,7 +20,7 @@ _The following table is an effort to group the work into driving motivations_
 |[Integration of ckanext-scheming](#integration-of-ckanext-scheming)|
 |[Integration of Friction-less Data](#integration-of-friction-less-data)|
 |[Federation](#federation)|
-|[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
+|[* Integration of ckanext-dcat](#integration-of-ckanext-dcat)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
