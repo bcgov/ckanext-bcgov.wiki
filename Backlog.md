@@ -1,5 +1,20 @@
 # ToDo
 
+| RoadMap descriptions |
+| ----------- |
+|[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
+|[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
+|[Data Currency and Activeness Tooling](#data-currency-and-activeness-tooling)|
+|[Interoperability with Authentication Services](#interoperability-with-authentication-services)|
+|[Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
+|[Editor Tools Enhancements](#editor-tools-enhancements)|
+|[Commenting System Replacement](#commenting-system-replacement)|
+|[UX/UI study of editors and data users](#uxui-study-of-editors-and-data-users)|
+|[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
+|[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
+|[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
+|[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
+
 # Data Search Enhancements and Find-ability enhancements
 
 ### The search feature can be improved.
@@ -23,3 +38,65 @@ This extension provides multiple plugins that make it easier for your users to d
 * [similar_datasets](https://github.com/stadt-karlsruhe/ckanext-discovery#similar-datasets): Adds a list of similar datasets to the dataset detail view
 * [solr_query_config](https://github.com/stadt-karlsruhe/ckanext-discovery#solr-query-config): Allows you to easily override the parameters that CKAN passes to Solr
 * [tag_cloud](https://github.com/stadt-karlsruhe/ckanext-discovery#tag-cloud): Replaces the list of frequent tags on the home page with a tag cloud that shows the most popular tags scaled according to their popularity
+
+# Data Currency and Activeness Tooling
+
+Design and build integrated services which collect and present operational intelligence on data currency and activeness.
+Work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
+
+This is potential large.  many system write logs.  I have an idea:
+* collect logs, unstructured time series data, 
+* transform it into structured data (with Logstash or some other tool),
+* load it into some nosql system - i'm thinking ElasticSearch
+* create visualization with Elk.
+
+I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
+
+## Interoperability with Authentication Services
+Integrate with
+* BCEID
+* 3rd party authentication services such as Facebook, Google, AWS IAM, Twitter, GitHub, Instagram.
+
+The motivation for this is to allow other users to access and contribute data.  Potentially municipalities could add data to the catalogue if their users could be authenticated.
+
+## Integration improvements with internal Data BC Service
+* SDE, 
+* ArcMap, 
+* iMapBC (a layer visualization tool developed by the Ministry), 
+* Hectares BC (a Web-accessible geographic analysis tool developed by the Ministry), 
+* DataBC Mashup Framework (a dataset combination and Web mapping tool developed by the Ministry), 
+* the BC Geographic Warehouse (an Oracle repository of BC Government spatial datasets), 
+* and provisioning of CSW.
+
+# Editor Tools Enhancements
+Authoring (Metadata Management) enhancements:
+* addition of validation,
+* auto-completion, and 
+* UI/UX improvements
+
+# UX/UI study of editors and data users 
+
+We need to perform an assessment of the user experience.
+I hypothesize that we have 4 groups of users:
+* new editors 
+* experience editors
+* experienced users of the catalogue - people looking for, finding, and using data
+* inexperienced users
+### some brain storming:
+* somehow to some user testing with-in the catalogue 101
+* Hackathons - be prepared and gather info when our data is being used.
+* solicit is from users - reach out - gather a list of recently logged in users, contact them, call them.
+
+# Include map layernames / business field names in catalogue  
+
+The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
+More detail needed here.
+
+# Position the Catalogue for high availability and Cloud readiness
+
+more detail needed.
+
+# Build integrated services for operational intelligence collection and presentation
+
+more detail needed.
+
