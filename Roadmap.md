@@ -17,7 +17,7 @@ _The following table is an effort to group the work into driving motivations_
 | RoadMap descriptions |
 | ----------- |
 |[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)|
-|[Integration of ckanext-scheming](#metadata-schema-modifications)|
+|[Integration of ckanext-scheming](##integration-of-ckanext-scheming)|
 |[Integration of Friction-less Data](https://frictionlessdata.io)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
 |[Federation](#federation)|
