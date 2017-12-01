@@ -128,7 +128,10 @@ From my discussion with Greg Lawrance:
 > * If they do it only once a year that would not work: their data would be stale.
 > Greg had other names for Surrey and Alberta … my memory is not good on this…I could be making this up.  Elaine I did get your email stating you have contacts.
 > **In short reaching out to people in each jurisdiction is the way to start.**
-
+### Making the DataBC Catalogue federation capable with the Federal Government:
+#### Adoption Subjects following the Federatl Government's standard.
+> I realized something and Greg confirmed it: the current **Sectors** have nothing to do with the structure of data in the BCGW, the Layer Library, the Layer Picker, etc.
+> We can change from **Sectors** to **Subjects** freely.
 
 
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
