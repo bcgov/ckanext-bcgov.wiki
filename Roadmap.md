@@ -251,13 +251,13 @@ From a conversation with Greg Lawrance:
 
 I learned that there are many more Subjects not listed in the list below.  These come for the [Government of Canada Core Subject Thesaurus](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)
 
-A _sketch_ of the change process:
+#### A _sketch_ of the change process:
 * define the change:
   * will we remove Sectors at the sub-organization level.
   * will editors assign subjects at the metadata record level.
 * contact editors and custodians informing them of the change.
 
-A _sketch_ of the technical change:
+#### A _sketch_ of the technical change:
 * Sectors are part of the facet search
   * remove sectors from the facet search
   * remove sectors from the DB and code
