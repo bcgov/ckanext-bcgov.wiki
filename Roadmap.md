@@ -7,7 +7,7 @@ _The following table is an effort to group the work by driving motivations_
 
 | Driving Objectives | Description |
 | ------------------ | ----------- |
-| Federation | This needs further fleshing out |
+| Federation | This needs further fleshing out<br><ul><li>foo</li><li>goo</li></ul>|
 | UI/UX Enhancements | This is a broad objective.  There are specific bug fixes and low hanging fruit.  There is more to do |
 | Find-ability through search engines | This is adoption of best practices as described on Schema.org |
 | NRS Driven Enhancements | We've made promises to NRS Latitude |
