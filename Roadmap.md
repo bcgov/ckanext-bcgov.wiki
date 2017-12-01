@@ -68,7 +68,7 @@ More detail needed here.
 
 > RDF is a standard model for data interchange on the Web. RDF has features that facilitate data merging even if the underlying schemas differ, and it specifically supports the evolution of schemas over time without requiring all the data consumers to be changed.
 
-# Integrate new Distribution Download interface: Persistent Order Widget (POW)
+# Integrate Persistent Order Widget (POW)
 
 The previous Download Service called the Data Warehouse Download Service (DWDS) was a distinct system from the Catalogue.
 The interface and user experience was too jarring: 
