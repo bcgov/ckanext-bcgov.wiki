@@ -37,6 +37,13 @@ This extension provides multiple plugins that make it easier for your users to d
 * [solr_query_config](https://github.com/stadt-karlsruhe/ckanext-discovery#solr-query-config): Allows you to easily override the parameters that CKAN passes to Solr
 * [tag_cloud](https://github.com/stadt-karlsruhe/ckanext-discovery#tag-cloud): Replaces the list of frequent tags on the home page with a tag cloud that shows the most popular tags scaled according to their popularity
 
+# Metadata Record and resource view enhancements
+
+Improvement of UI/UX on Metadata Record View and Resource View.
+* additions of links to external services (WMS, etc.),
+* specific resource information for specific types of resources,
+* removal or de-emphasis of some presented information
+
 # Data Currency and Activeness Tooling
 
 Design and build integrated services which collect and present operational intelligence on data currency and activeness.
