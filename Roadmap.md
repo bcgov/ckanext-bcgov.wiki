@@ -92,7 +92,7 @@ More detail needed here.
 > Together, the `datapackage.json` and the `datafile` are usable by tools that provide transformation, validation, and comprehension.
 >  
 > This is about enhancing the usability of data by providing a `datapackage.json` file.  This file contains type mapping for fields and other properties.
-> This and a number of tools around frictionless level up tabular data & Geospatial:  with the tools data can be easily transformed, verified and more.  Data becomes more usable.
+> This, and a number of tools around frictionless "level up" tabular data & Geospatial:  with the tools data can be easily transformed, verified and more.  Data becomes more usable.
 > For the AMBER project, Greg has an objective for columns that contain identity information: These will be classified using frictionless.  This is so that Identity data will be separated.
 > Also, Greg has the idea that data can be linked across datasets.  These are possible with Frictionless.
 
