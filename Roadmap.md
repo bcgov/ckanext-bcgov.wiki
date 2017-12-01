@@ -17,9 +17,10 @@ _The following table is an effort to group the work into driving motivations_
 | RoadMap descriptions |
 | ----------- |
 |[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)|
-|[Metadata Schema modifications](#metadata-schema-modifications)|
+|[Integration of ckanext-scheming](#metadata-schema-modifications)|
+|[Integration of Friction-less Data](https://frictionlessdata.io)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
-|[Interoperability Enhancements](#interoperability-enhancements)|
+|[Federation](#federation)|
 |[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
@@ -41,6 +42,18 @@ A/ We chose to proceed with the Rebase.
 * CAD is now online
 * It's deployed to OpenShift
 
+# Integration of [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
+
+This will add the ability to modify our schema through configuration rather than a modeling and development exercise.
+This will allow us to add metadata elements to satisfy requirements for Federation, and For the NRS schema requests.
+This will allow us to share our schema more easily.
+
+*Status:* Status: converting the current scheming for dataset to use this extension.
+
+# Integration of [Friction-less Data](https://frictionlessdata.io)
+
+More detail needed here.
+
 # Metadata Schema modifications
 
 * Implement [Table Schema](http://specs.frictionlessdata.io/table-schema/) and field search.
@@ -54,11 +67,11 @@ Improvement of UI/UX on Metadata Record View and Resource View.
 * specific resource information for specific types of resources,
 * removal or de-emphasis of some presented information
 
-# Interoperability Enhancements
+# Federation
 
-## Interoperability with other Catalogues
+## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
 
-Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
+> Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
 
 #### Data Catalog Vocabulary - (DCAT) - https://www.w3.org/TR/vocab-dcat/
 > DCAT is an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web. [This document](https://www.w3.org/TR/vocab-dcat/) defines the schema and provides examples for its use.
@@ -69,7 +82,7 @@ Implement DCAT and ISO19139 with a successful pilot implementation with another 
 
 > RDF is a standard model for data interchange on the Web. RDF has features that facilitate data merging even if the underlying schemas differ, and it specifically supports the evolution of schemas over time without requiring all the data consumers to be changed.
 
-# Dataset Download Enhancements
+# Integrate new Distribution Download interface: Persistent Order Widget (POW)
 
 The previous Download Service called the Data Warehouse Download Service (DWDS) was a distinct system from the Catalogue.
 The interface and user experience was too jarring: 
@@ -90,18 +103,22 @@ There are two tools available to replace the old DWDS interface.
 
 We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
-# Commenting System Replacement
-Remove unused Disqus extension
+# Asses state of integration of Disqu
+Asses:
+* Is the ckanext-bcgov plugin for Disqus broken
+* How much effort is it to fix it
 
 more detail needed.
 
 # Perform an environmental review of existing extensions for utility and application to BCDC
-
+**DONE**
 This can be done as an in-house exercise.  
 * create a script for people to follow
 * standardize the method of collection - past into a shared spread sheet?  some method of compiling the results.
 
 # Implement subject categories and drop sector classification
+
+**MORE DETAIL NEEDED**
 
 There is an existing ticket for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
 
