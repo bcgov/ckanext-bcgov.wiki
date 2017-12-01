@@ -182,7 +182,21 @@ Assess:
 * Is the ckanext-bcgov plugin for Disqus broken
 * How much effort is it to fix it
 
-more detail needed.
+
+> It's broken.  I'll venture a guess that it's simply a configuration issue or a small code change.
+>
+> I got admin access to the disqus moderation tools.  I see no outstanding comments.
+> 
+> I composed two comments: one as an anonymous user the other logged in with my idir.
+> The comment submission process appears to work correctly.
+> I saw no errors in the logs - though there are never errors in the PROD logs.  
+> In fact I could not see any indication of any code path in the disqus extension being executed.
+> I looked again at the admin console and found nothing.
+> 
+> I explored the code a bit and learned that the disqus plugin is part of ckanext-bcgov.
+> I'm going to guess that it is simply misconfigured.
+
+
 
 # Implement subject categories and drop sector classification
 
