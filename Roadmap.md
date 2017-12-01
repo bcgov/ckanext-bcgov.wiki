@@ -32,7 +32,14 @@
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
 This is "in progress".  
-The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
+Q/ The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.
+A/ We chose to proceed with the Rebase.
+
+* This complete - Ready for testing by 
+* Rebase is complete.
+* CAD is now online
+* It's deployed to OpenShift
+
 
 # Data Search Enhancements and Find-ability enhancements
 
