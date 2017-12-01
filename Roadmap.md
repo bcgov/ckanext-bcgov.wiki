@@ -10,7 +10,6 @@
 |[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
-|[Data Currency and Activeness Tooling](#data-currency-and-activeness-tooling)|
 |[Interoperability Enhancements](#interoperability-enhancements)|
 |[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
 |[* Interoperability with Authentication Services](#interoperability-with-authentication-services)|
@@ -53,19 +52,6 @@ Improvement of UI/UX on Metadata Record View and Resource View.
 * specific resource information for specific types of resources,
 * removal or de-emphasis of some presented information
 
-# Data Currency and Activeness Tooling
-
-Design and build integrated services which collect and present operational intelligence on data currency and activeness.
-Work with infrastructure / DA on a service to log and share data currency and update info via the catalogue
-
-This is potential large.  many system write logs.  I have an idea:
-* collect logs, unstructured time series data, 
-* transform it into structured data (with Logstash or some other tool),
-* load it into some nosql system - i'm thinking ElasticSearch
-* create visualization with Elk.
-
-I'm not attached to what stack we use.  I see a gap.  We need to be better informed of our systems, how they perform, when they fall over or hickup.
-
 # Interoperability Enhancements
 
 ## Interoperability with other Catalogues
@@ -80,28 +66,6 @@ Implement DCAT and ISO19139 with a successful pilot implementation with another 
 #### Resource Description Framework - (RDF) - https://www.w3.org/RDF/
 
 > RDF is a standard model for data interchange on the Web. RDF has features that facilitate data merging even if the underlying schemas differ, and it specifically supports the evolution of schemas over time without requiring all the data consumers to be changed.
-
-## Interoperability with Authentication Services
-Integrate with
-* BCEID
-* 3rd party authentication services such as Facebook, Google, AWS IAM, Twitter, GitHub, Instagram.
-
-The motivation for this is to allow other users to access and contribute data.  Potentially municipalities could add data to the catalogue if their users could be authenticated.
-
-## Integration improvements with internal Data BC Service
-* SDE, 
-* ArcMap, 
-* iMapBC (a layer visualization tool developed by the Ministry), 
-* Hectares BC (a Web-accessible geographic analysis tool developed by the Ministry), 
-* DataBC Mashup Framework (a dataset combination and Web mapping tool developed by the Ministry), 
-* the BC Geographic Warehouse (an Oracle repository of BC Government spatial datasets), 
-* and provisioning of CSW.
-
-# Editor Tools Enhancements
-Authoring (Metadata Management) enhancements:
-* addition of validation,
-* auto-completion, and 
-* UI/UX improvements
 
 # Dataset Download Enhancements
 
@@ -129,37 +93,11 @@ Remove unused Disqus extension
 
 more detail needed.
 
-# UX/UI study of editors and data users 
-
-We need to perform an assessment of the user experience.
-I hypothesize that we have 4 groups of users:
-* new editors 
-* experience editors
-* experienced users of the catalogue - people looking for, finding, and using data
-* inexperienced users
-### some brain storming:
-* somehow to some user testing with-in the catalogue 101
-* Hackathons - be prepared and gather info when our data is being used.
-* solicit is from users - reach out - gather a list of recently logged in users, contact them, call them.
-
 # Perform an environmental review of existing extensions for utility and application to BCDC
 
 This can be done as an in-house exercise.  
 * create a script for people to follow
 * standardize the method of collection - past into a shared spread sheet?  some method of compiling the results.
-
-# Include map layernames / business field names in catalogue  
-
-The integration between MPCM, BCGW, DWDS, AGOL and application can benefit from this.
-More detail needed here.
-
-# Position the Catalogue for high availability and Cloud readiness
-
-more detail needed.
-
-# Build integrated services for operational intelligence collection and presentation
-
-more detail needed.
 
 # Implement subject categories and drop sector classification
 
