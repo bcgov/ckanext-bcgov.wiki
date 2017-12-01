@@ -222,6 +222,29 @@ From a conversation with Greg Lawrance:
 |Service| 33|
 |Social Services| 9|
 |Transportation| 8|
+* ISO-19115 Topics are mandatory for Geographic dataset resources.
+* ISO-19115 topics:
+| topic | count |
+| ----- | ----- |
+|biota| 764|
+|boundaries| 652|
+|planningCadastre| 292|
+|environment| 282|
+|economy| 244|
+|imageryBaseMapsEarthCover| 191|
+|geoscientificInformation| 166|
+|inlandWaters| 159|
+|society| 102|
+|location| 70|
+|transportation| 54|
+|structure| 42),
+|utilitiesCommuncation| 40|
+|oceans| 18|
+|climatologyMeteorologyAtmosphere| 16|
+|health|12|
+|elevation|6|
+|farming|4|
+|unknown| 1|
 
 ### Our Sector classification is a barrier to the Feds federating with us.
 
