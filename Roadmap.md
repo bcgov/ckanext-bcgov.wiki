@@ -132,6 +132,11 @@ From my discussion with Greg Lawrance:
 #### Adoption Subjects following the Federatl Government's standard.
 > I realized something and Greg confirmed it: the current **Sectors** have nothing to do with the structure of data in the BCGW, the Layer Library, the Layer Picker, etc.
 > We can change from **Sectors** to **Subjects** freely.
+#### Our Sector Classification is a barrier to the Federal Government's object of Federating with us [verify]
+#### Adding missing metadata fields
+> * Greg described **a long thorough exercise we went through to arrive at our defined schemas**.  We’ve identified the minimum useful set of metadata fields.
+> * A big consideration is to not overwhelm editors with reams and reams of fields to input.  This brings up the UI/UX for editors.  Can we do a better job?
+#### the ckanext-scheming extension make modifying our schema a configuration exercise not a analysis and code change exercise.
 
 
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
