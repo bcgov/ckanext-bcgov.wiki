@@ -7,7 +7,7 @@ _The following table is an effort to group the work by driving motivations_
 
 | Driving Objectives | Description |
 | ------------------ | ----------- |
-| Federation | This needs further fleshing out<br><ul><li>foo</li><li>goo</li></ul>|
+| Federation | This needs further fleshing out<br><ul><li>[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)</li><li>[Integration of ckanext-scheming](#integration-of-ckanext-scheming)</li><li>[Integration of ckanext-dcat](#itegration-of-ckanext-dcat)</li><li>[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)</li></ul>|
 | UI/UX Enhancements | This is a broad objective.  There are specific bug fixes and low hanging fruit.  There is more to do |
 | Find-ability through search engines | This is adoption of best practices as described on Schema.org |
 | NRS Driven Enhancements | We've made promises to NRS Latitude |
