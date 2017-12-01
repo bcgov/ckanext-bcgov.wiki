@@ -186,8 +186,8 @@ more detail needed.
 
 # Implement subject categories and drop sector classification
 
-**MORE DETAIL NEEDED**
-_Update: Dec 1_
+**MORE DETAIL NEEDED**  
+_Update: Dec 1_  
 From a conversation with Greg Lawrance:  
 > **How to Switch to Subjects:**  
 > Get agreement between branch directors on what to set for their Subjects.  
