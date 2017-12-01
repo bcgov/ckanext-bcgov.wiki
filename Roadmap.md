@@ -249,6 +249,8 @@ From a conversation with Greg Lawrance:
 
 ### Our Sector classification is a barrier to the Feds federating with us.
 
+I learned that there are many more Subjects not listed in the list below.  These come for the [Government of Canada Core Subject Thesaurus](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)
+
 There is an existing ticket for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
 
 From the Canadian federal government's taxonomy [site](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)  the 19 subjects are:
