@@ -21,7 +21,7 @@ _The following table is an effort to group the work into driving motivations_
 |[Integration of Friction-less Data](#integration-of-friction-less-data)|
 |[Federation](#federation)|
 |[* Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
-|[Dataset Download Enhancements](#dataset-download-enhancements)|
+|[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)|
 |[Commenting System Replacement](#commenting-system-replacement)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
