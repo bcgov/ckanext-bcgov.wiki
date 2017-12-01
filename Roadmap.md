@@ -50,6 +50,10 @@ This is "in progress".
 
 *Status:* Status: converting the current scheming for dataset to use this extension.
 
+#### Question raised by Greg:
+* our current system has many assertions built into the form submissions.  This was quite a big deal
+* Does scheming have facilities that satisfy our form validation/assertion needs?
+
 # Integration of [Friction-less Data](https://frictionlessdata.io)
 
 Frictionless Data shortens the path from data to insight with a collection of specifications and software for the publication, transport, and consumption of data.
