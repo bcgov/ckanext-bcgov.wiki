@@ -58,11 +58,11 @@ More detail needed here.
 > Have you ever been given a CSV and wanted to load it into a DB Table so that you can do queries, visualizations or otherwise analyze it?
 > 
 > You get a CSV:
-> •         it may have some title information, 
-> •         maybe a blank line, 
-> •         maybe some headers, 
-> •         some headers could be missing, 
-> •         finally you have the data.
+> * it may have some title information, 
+> * maybe a blank line, 
+> * maybe some headers, 
+> * some headers could be missing, 
+> * finally you have the data.
 >  
 > Looking at the Data:
 > •         the data could have blank lines,
