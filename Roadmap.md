@@ -211,7 +211,7 @@ From a conversation with Greg Lawrance:
 * Sectors are assigned at the Sub-organization level.
 * current use of Sectors:  
 | Sector | usage count |
-| ---- | ---- |
+| ------ | ----------- |
 |Economy| 28|
 |Education| 6|
 |Finance| 7|
