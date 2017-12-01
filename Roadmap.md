@@ -111,9 +111,9 @@ More detail needed here.
 | Do they require identical taxonomy?  (Subject/Sector)| |
 | Do they require all metadata be available in both official languages?| |
 
-From my discussion with Greg Lawrance:
-**Q:** Is ferderation a simple matter of runnin a harvester?
-**A:** No.  If we were to harvest other catalogue's metadata, their schema must be the same as ours.
+From my discussion with Greg Lawrance:  
+**Q:** Is ferderation a simple matter of runnin a harvester?  
+**A:** No.  If we were to harvest other catalogue's metadata, their schema must be the same as ours.  
 > Greg questioned the value of collecting other catalogue's metadata.
 > Google is the _de facto_ search engine that everyone uses. It is ubiquitous.  We don't want to reinvent/reproduce what they already do.
 > Harvesting other catalogues is only one side of the federation equation: Say the feds want to federate with us, again our catalogue would need to ahve the same metadata fields as theirs.
