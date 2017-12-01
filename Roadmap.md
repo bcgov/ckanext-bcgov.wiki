@@ -100,6 +100,37 @@ More detail needed here.
 
 # Federation
 
+| Questions | Answers |
+| --------- | ------- |
+| Who are the contacts in each jurisdiction? | Ian Ward for the feds (BoxKite guy?) |
+| Does the Federal government have any documented guidelines on federation? | |
+| What requirements does each jurisdiction have in order to federate with us? | |
+| What is their definition of federations? will they harvest us? | |
+| If they harvest us, what are all the technical issues? | Frequency, load, |
+| do they require identical metadata schema? | |
+| Do they require identical taxonomy?  (Subject/Sector)| |
+| Do they require all metadata be available in both official languages?| |
+
+From my discussion with Greg Lawrance:
+**Q:** Is ferderation a simple matter of runnin a harvester?
+**A:** No.  If we were to harvest other catalogue's metadata, their schema must be the same as ours.
+> Greg questioned the value of collecting other catalogue's metadata.
+> Google is the _de facto_ search engine that everyone uses. It is ubiquitous.  We don't want to reinvent/reproduce what they already do.
+> Harvesting other catalogues is only one side of the federation equation: Say the feds want to federate with us, again our catalogue would need to ahve the same metadata fields as theirs.
+>   It is an objective of the federal government to federate.  If someone searches their catalogue and they find “bear habitat” data that comes from our (BC) catalogue, They would be very happy.
+> I asked if we have contacts or how to go about it.
+> **Yes**, reach out to someone and ask them what their plan is, how close they are to it, what they need from us, etc.  
+> Greg reminded me that our catalogue is in English – **Do the feds have a plan for translation?**
+> Greg mentioned some names: Ian Ward for the feds (BoxKite guy?)   Greg assured me that Ian is sharp (my word).  If they were to harvest our data they would do it wisely.  
+> They would not hammer us bringing us down – Ian is sharp – we should consider this.
+> Greg brought up some risks:
+> * What interval to they intend to perform harvesting?  
+> * If they do it only once a year that would not work: their data would be stale.
+> Greg had other names for Surrey and Alberta … my memory is not good on this…I could be making this up.  Elaine I did get your email stating you have contacts.
+> **In short reaching out to people in each jurisdiction is the way to start.**
+
+
+
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
 
 > Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
