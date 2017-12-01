@@ -224,6 +224,7 @@ From a conversation with Greg Lawrance:
 |Transportation| 8|
 * ISO-19115 Topics are mandatory for Geographic dataset resources.
 * ISO-19115 topics:
+
 | topic | count |
 | ----- | ----- |
 |biota| 764|
