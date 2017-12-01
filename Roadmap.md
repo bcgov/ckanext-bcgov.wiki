@@ -7,21 +7,13 @@
 | RoadMap descriptions |
 | ----------- |
 |[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)|
-|[Data Search Enhancements and Find-ability enhancements](#data-search-enhancements-and-find-ability-enhancements)|
 |[Metadata Schema modifications](#metadata-schema-modifications)|
 |[Metadata Record and resource view enhancements](#metadata-record-and-resource-view-enhancements)|
 |[Interoperability Enhancements](#interoperability-enhancements)|
 |[* Interoperability with other Catalogues](#interoperability-with-other-catalogues)|
-|[* Interoperability with Authentication Services](#interoperability-with-authentication-services)|
-|[* Integration improvements with internal Data BC Service](#itegration-improvements-with-internal-data-bc-services)|
-|[Editor Tools Enhancements](#editor-tools-enhancements)|
 |[Dataset Download Enhancements](#dataset-download-enhancements)|
 |[Commenting System Replacement](#commenting-system-replacement)|
-|[UX/UI study of editors and data users](#uxui-study-of-editors-and-data-users)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
-|[Include map layernames / business field names in catalogue](#include-map-layernames--business-field-names-in-catalogue)|
-|[Position the Catalogue for high availability and Cloud readiness](#position-the-catalogue-for-high-availability-and-cloud-readiness)|
-|[Build integrated services for operational intelligence collection and presentation](#build-integrated-services-for-operational-intelligence-collection-and-presentation)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
 |[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
