@@ -183,7 +183,7 @@ From a conversation with Greg Lawrance:
 > **How to Switch to Subjects:**  
 > Get agreement between branch directors on what to set for their Subjects.  
 > **Historical motivation:**  Ministries were mandated to publish data in sectors.  Sectors were added at the Ministry level and the sub-org level.  This didn’t work.  
-> **Idea:* allow editors to set Subject at the metadata record level.
+> **Idea:** allow editors to set Subject at the metadata record level.
  
 ### Our Sector classification is a barrier to the Feds federating with us.
 
