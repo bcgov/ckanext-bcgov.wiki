@@ -207,7 +207,20 @@ From a conversation with Greg Lawrance:
 > Get agreement between branch directors on what to set for their Subjects.  
 > **Historical motivation:**  Ministries were mandated to publish data in sectors.  Sectors were added at the sub-organization (Division) level.  This didn’t work.  
 > **Idea:** allow editors to set Subject at the metadata record level.
- 
+
+* Sectors are assigned at the Sub-organization level.
+* current use of Sectors: | Sector | usage count |
+| ---- | ---- |
+|Economy| 28|
+|Education| 6|
+|Finance| 7|
+|Health and Safety| 16|
+|Justice| 7|
+|Natural Resources| 70|
+|Service| 33|
+|Social Services| 9|
+|Transportation| 8|
+
 ### Our Sector classification is a barrier to the Feds federating with us.
 
 There is an existing ticket for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
