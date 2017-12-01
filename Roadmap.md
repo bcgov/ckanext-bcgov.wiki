@@ -22,7 +22,7 @@ _The following table is an effort to group the work into driving motivations_
 |[Federation](#federation)|
 |[* Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
 |[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)|
-|[Commenting System Replacement](#commenting-system-replacement)|
+|[Asses State of Disqus Integration](#asses-state-of-disqus-integration)|
 |[Perform an environmental review of existing extensions for utility and application to BCDC](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
@@ -89,7 +89,7 @@ There are two tools available to replace the old DWDS interface.
 
 We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
-# Asses state of integration of Disqu
+# Asses state of Disqus integration
 Asses:
 * Is the ckanext-bcgov plugin for Disqus broken
 * How much effort is it to fix it
