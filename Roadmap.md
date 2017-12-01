@@ -34,19 +34,19 @@ _The following table is an effort to group the work by driving motivations_
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
 This is "in progress".  
-Q/ The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.  
-A/ We chose to proceed with the Rebase.
+**Q:** The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.  
+**A:** We chose to proceed with the Rebase.
 
-* This complete - Ready for testing by 
-* Rebase is complete.
-* CAD is now online
-* It's deployed to OpenShift
+* This _complete_ - Ready for testing by the catalogue team
+ * Rebase is complete.
+ * CAD is now online
+ * It's deployed to OpenShift
 
 # Integration of [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
 
-This will add the ability to modify our schema through configuration rather than a modeling and development exercise.
-This will allow us to add metadata elements to satisfy requirements for Federation, and For the NRS schema requests.
-This will allow us to share our schema more easily.
+* This will add the ability to modify our schema through configuration rather than a modeling and development exercise.
+* This will allow us to add metadata elements to satisfy requirements for Federation, and For the `NRS` schema requests.
+* This will allow us to share our schema more easily.
 
 *Status:* Status: converting the current scheming for dataset to use this extension.
 
