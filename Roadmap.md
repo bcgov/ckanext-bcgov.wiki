@@ -54,19 +54,6 @@ This will allow us to share our schema more easily.
 
 More detail needed here.
 
-# Metadata Schema modifications
-
-* Implement [Table Schema](http://specs.frictionlessdata.io/table-schema/) and field search.
-* Implement [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
-more detail needed.
-
-# Metadata Record and resource view enhancements
-
-Improvement of UI/UX on Metadata Record View and Resource View.
-* additions of links to external services (WMS, etc.),
-* specific resource information for specific types of resources,
-* removal or de-emphasis of some presented information
-
 # Federation
 
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
