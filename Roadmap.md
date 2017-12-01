@@ -65,27 +65,27 @@ More detail needed here.
 > * finally you have the data.
 >  
 > Looking at the Data:
-> •         the data could have blank lines,
-> •         empty values,
-> •         garbage,
-> •         characters in strange encodings.
+> * the data could have blank lines,
+> * empty values,
+> * garbage,
+> * characters in strange encodings.
 > 
 > To load this file into a DB table you have to 
-> •         look into the CSV and guess at what each column’s type is, 
-> •         guess the columns purpose
-> •         guess the allowed values
-> •         guess character encoding the file has. 
+> * look into the CSV and guess at what each column’s type is, 
+> * guess the columns purpose
+> * guess the allowed values
+> * guess character encoding the file has. 
 > For CSVs containing geospatial data you have to: 
-> •         guess what order lat/log or long/lat, 
-> •         coordinate system, 
-> •         projection, 
-> •         time stamp format etc.
+> * guess what order lat/log or long/lat, 
+> * coordinate system, 
+> * projection, 
+> * time stamp format etc.
 >  
 > Frictionless proposed: 
-> •         every CSV has an accompanying datapackage.json.  
-> •         This is a manifest in a standard, machine readable format (JSON). 
-> •         It uses standardized type taxonomy. 
-> •         It describes every aspect of the accompanying data file.
+> * every CSV has an accompanying datapackage.json.  
+> * This is a manifest in a standard, machine readable format (JSON). 
+> * It uses standardized type taxonomy. 
+> * It describes every aspect of the accompanying data file.
 >  
 > Together, the datapackage.json and the datafile are usable by tools that provide transformation, validation, and comprehension.
 >  
