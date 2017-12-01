@@ -251,6 +251,23 @@ From a conversation with Greg Lawrance:
 
 I learned that there are many more Subjects not listed in the list below.  These come for the [Government of Canada Core Subject Thesaurus](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)
 
+A _sketch_ of the change process:
+* define the change:
+ * will we remove Sectors at the sub-organization level.
+ * will editors assign subjects at the metadata record level.
+* contact editors and custodians informing them of the change.
+
+A _sketch_ of the technical change:
+* Sectors are part of the facet search
+ * remove sectors from the facet search
+ * remove sectors from the DB and code
+* add Subjects to the DB and Code
+ * adding this as another metadata element to metadata records.
+* add Subjects as a facet and the UI.
+* automate as much as possible the migration from Sectors to Subjects
+ * Some subjects correspond with Sectors - we can set the subject for metadata records where they match
+ * where there is no corresponding subject, contact editors/custodians soliciting what they wish.
+
 There is an existing ticket for this [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
 
 From the Canadian federal government's taxonomy [site](http://www.thesaurus.gc.ca/default.asp?lang=En&n=EAEAD1E6-1)  the 19 subjects are:
