@@ -20,7 +20,7 @@ _The following table is an effort to group the work by driving motivations_
 |[Integration of ckanext-scheming](#integration-of-ckanext-scheming)|
 |[Integration of Friction-less Data](#integration-of-friction-less-data)|
 |[Federation](#federation)|
-|[* Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
+|[Integration of ckanext-dcat](#itegration-of-ckanext-dcat)|
 |[Integrate Persistent Order Widget](#integrate-persistent-order-widget-pow)|
 |[Asses State of Disqus Integration](#asses-state-of-disqus-integration)|
 |[Implement subject categories and drop sector classification](#implement-subject-categories-and-drop-sector-classification)|
