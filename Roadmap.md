@@ -28,7 +28,9 @@ _The following table is an effort to group the work into driving motivations_
 |[Add Schema.org classification - to improve find-ability](#add-schemaorg-classification---to-improve-find-ability)|
 |[Create a single map preview for geographic records](##create-a-single-map-preview-for-geographic-records)|
 
-
+| Completed | Description |
+| --------- | ----------- |
+|[Audit CKAN implementations and their adoption of Extensions](#perform-an-environmental-review-of-existing-extensions-for-utility-and-application-to-bcdc)|
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
@@ -96,7 +98,8 @@ Asses:
 
 more detail needed.
 
-# Perform an environmental review of existing extensions for utility and application to BCDC
+# Audit CKAN implementations and their adoption of Extensions
+Perform an environmental review of existing extensions for utility and application to BCDC
 **DONE**
 This can be done as an in-house exercise.  
 * create a script for people to follow
