@@ -209,7 +209,8 @@ From a conversation with Greg Lawrance:
 > **Idea:** allow editors to set Subject at the metadata record level.
 
 * Sectors are assigned at the Sub-organization level.
-* current use of Sectors: | Sector | usage count |
+* current use of Sectors:  
+| Sector | usage count |
 | ---- | ---- |
 |Economy| 28|
 |Education| 6|
