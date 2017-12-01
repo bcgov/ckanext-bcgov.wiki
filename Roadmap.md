@@ -85,8 +85,9 @@ More detail needed here.
 > **Frictionlessdata proposes:** 
 > * every CSV has an accompanying `datapackage.json`
 > * This is a manifest in a standard, machine readable format (`JSON`). 
-> * It uses standardized type taxonomy. 
+> * It uses standardized Schema and type taxonomy. 
 > * It describes every aspect of the accompanying data file.
+> * It can describe foreign key relationships to other files.
 >  
 > Together, the `datapackage.json` and the `datafile` are usable by tools that provide transformation, validation, and comprehension.
 >  
