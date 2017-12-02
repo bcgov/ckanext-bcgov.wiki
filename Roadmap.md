@@ -33,7 +33,7 @@ _The following table is an effort to group the work by driving motivations_
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -56,16 +56,9 @@ This is "in progress".
 
 # Integration of [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
 
-* This will add the ability to modify our schema through configuration rather than a modeling and development exercise.
-* This will allow us to add metadata elements to satisfy requirements for Federation, and For the `NRS` schema requests.
-* This will allow us to share our schema more easily.
-
-*Status:* Status: converting the current scheming for dataset to use this extension.
-
-
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
-|#### Question raised by Greg:<br>* our current system has many assertions built into the form submissions.  This was quite a big deal<br>* Does scheming have facilities that satisfy our form validation/assertion needs? | |
+|**Question raised by Greg:**<br>* our current system has many assertions built into the form submissions.  This was quite a big deal<br>* Does scheming have facilities that satisfy our form validation/assertion needs? | |
 
 | Technical work unit | description |
 | ------------- | -------- |
@@ -76,13 +69,16 @@ This is "in progress".
 | ------ |
 | |
 
-#### Question raised by Greg:
-* our current system has many assertions built into the form submissions.  This was quite a big deal
-* Does scheming have facilities that satisfy our form validation/assertion needs?
+* This will add the ability to modify our schema through configuration rather than a modeling and development exercise.
+* This will allow us to add metadata elements to satisfy requirements for Federation, and For the `NRS` schema requests.
+* This will allow us to share our schema more easily.
+
+*Status:* Status: converting the current scheming for dataset to use this extension.
+
 
 # Integration of [Friction-less Data](https://frictionlessdata.io)
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -142,21 +138,8 @@ More detail needed here.
 
 # Federation
 
-
-| Unknowns | answers |
+| Questions/Unknowns | answers |
 | ---- | ---- |
-| | |
-
-| Technical work unit | description |
-| ------------- | -------- |
-|  | |
-
-|Deliverables | 
-| ------ |
-| |
-
-| Questions | Answers |
-| --------- | ------- |
 | Who are the contacts in each jurisdiction? | Ian Ward for the feds (BoxKite guy?) |
 | Does the Federal government have any documented guidelines on federation? | |
 | What requirements does each jurisdiction have in order to federate with us? | |
@@ -165,6 +148,14 @@ More detail needed here.
 | do they require identical metadata schema? | |
 | Do they require identical taxonomy?  (Subject/Sector)| |
 | Do they require all metadata be available in both official languages?| |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
 
 From my discussion with Greg Lawrance:  
 **Q:** Is ferderation a simple matter of runnin a harvester?  
@@ -196,9 +187,9 @@ From my discussion with Greg Lawrance:
 
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
-| | |
+| Is this simply a matter of adding `ckanext-dcat`?| |
 
 | Technical work unit | description |
 | ------------- | -------- |
@@ -221,7 +212,7 @@ From my discussion with Greg Lawrance:
 
 # Integrate Persistent Order Widget (POW)
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -254,7 +245,7 @@ We are currently working to unify the order experience using the POW though ther
 
 # Assess state of Disqus integration
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -288,7 +279,7 @@ Assess:
 
 # Implement subject categories and drop sector classification
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -443,7 +434,7 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 
 # Add Schema.org classification - to improve find-ability
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
@@ -467,7 +458,7 @@ From: http://schema.org/docs/faq.html
 
 # Create a single map preview for geographic records
 
-| Unknowns | answers |
+| Questions/Unknowns | Answers |
 | ---- | ---- |
 | | |
 
