@@ -62,11 +62,37 @@ This is "in progress".
 
 *Status:* Status: converting the current scheming for dataset to use this extension.
 
+
+| Unknowns | answers |
+| ---- | ---- |
+|#### Question raised by Greg:<br>* our current system has many assertions built into the form submissions.  This was quite a big deal<br>* Does scheming have facilities that satisfy our form validation/assertion needs? | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+| ckanext-scheming integration | |
+| ckanext-combination integration| |
+
+|Deliverables | 
+| ------ |
+| |
+
 #### Question raised by Greg:
 * our current system has many assertions built into the form submissions.  This was quite a big deal
 * Does scheming have facilities that satisfy our form validation/assertion needs?
 
 # Integration of [Friction-less Data](https://frictionlessdata.io)
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
 
 Frictionless Data shortens the path from data to insight with a collection of specifications and software for the publication, transport, and consumption of data.
 More detail needed here.
@@ -116,6 +142,19 @@ More detail needed here.
 
 # Federation
 
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 | Questions | Answers |
 | --------- | ------- |
 | Who are the contacts in each jurisdiction? | Ian Ward for the feds (BoxKite guy?) |
@@ -157,6 +196,18 @@ From my discussion with Greg Lawrance:
 
 ## Itegration of [ckanext-dcat](https://github.com/ckan/ckanext-dcat)
 
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 > Implement DCAT and ISO19139 with a successful pilot implementation with another Canadian catalogue (e.g. Government of Canada or City of Surrey) 
 
 #### Data Catalog Vocabulary - (DCAT) - https://www.w3.org/TR/vocab-dcat/
@@ -169,6 +220,18 @@ From my discussion with Greg Lawrance:
 > RDF is a standard model for data interchange on the Web. RDF has features that facilitate data merging even if the underlying schemas differ, and it specifically supports the evolution of schemas over time without requiring all the data consumers to be changed.
 
 # Integrate Persistent Order Widget (POW)
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
 
 The previous Download Service called the Data Warehouse Download Service (DWDS) was a distinct system from the Catalogue.
 The interface and user experience was too jarring: 
@@ -190,6 +253,19 @@ There are two tools available to replace the old DWDS interface.
 We are currently working to unify the order experience using the POW though there is a current challenge outlined above.
 
 # Assess state of Disqus integration
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 Assess:
 * Is the ckanext-bcgov plugin for Disqus broken
 * How much effort is it to fix it
@@ -211,6 +287,18 @@ Assess:
 
 
 # Implement subject categories and drop sector classification
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
 
 **MORE DETAIL NEEDED**  
 _Update: Dec 1_  
@@ -355,6 +443,18 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 
 # Add Schema.org classification - to improve find-ability
 
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 From Schema.org
 > Schema.org provides a collection of shared vocabularies webmasters can use to mark up their pages in ways that can be understood by the major search engines: Google, Microsoft, Yandex and Yahoo!
 
@@ -366,6 +466,19 @@ From: http://schema.org/docs/faq.html
 > Schema.org is a joint effort, in the spirit of sitemaps.org, to improve the web by creating a structured data markup schema supported by major search engines. On-page markup helps search engines understand the information on web pages and provide richer search results. A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure.
 
 # Create a single map preview for geographic records
+
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 - we have several map previews for geographic records, which use various map background and don't have legends. We should have one single preview for geographic records
 
 more detail needed.
