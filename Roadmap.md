@@ -33,6 +33,17 @@ _The following table is an effort to group the work by driving motivations_
 
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
+| Unknowns | answers |
+| ---- | ---- |
+| | |
+| Technical work unit | description |
+| ------------- | -------- |
+|  | |
+
+|Deliverables | 
+| ------ |
+| |
+
 This is "in progress".  
 **Q:** The questions was do we rebase on 2.7 or do we apply updates/patches to our 2.5.4 fork.  
 **A:** We chose to proceed with the Rebase.
