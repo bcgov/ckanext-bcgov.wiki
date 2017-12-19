@@ -14,7 +14,7 @@ _The following table is an effort to group the work by driving motivations_
 
 ***
 
-| RoadMap descriptions |
+| Table Of Contents - RoadMap descriptions |
 | ----------- |
 |[Upgrade BCGOV/CKAN (based on 2.5.4) to the latest stable release (2.7)](#upgrade-bcgovckan-based-on-254-to-the-latest-stable-release-27)|
 |[Integration of ckanext-scheming](#integration-of-ckanext-scheming)|
