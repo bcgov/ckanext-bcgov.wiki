@@ -87,7 +87,8 @@ This is "in progress".
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-| | |
+| What extensions or integrations exist for CKAN?| |
+| What are other CKAN installations doing?| |
 
 | Technical work unit | description |
 | ------------- | -------- |
