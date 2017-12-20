@@ -58,16 +58,19 @@ This is "in progress".
  * CAD is now online
  * It's deployed to OpenShift
 
+---
+
 # Integration of [ckanext-scheming](https://github.com/ckan/ckanext-scheming)
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-|**Question raised by Greg:**<br>* our current system has many assertions built into the form submissions.  This was quite a big deal<br>* Does scheming have facilities that satisfy our form validation/assertion needs? | |
+|**Question raised by Greg:**<br> * our current system has many assertions built into the form submissions.  This was quite a big deal<br> * Does scheming have facilities that satisfy our form validation/assertion needs? | Still to be verified but in my reading it appears that assertions are a capability of Scheming|
 
 | Technical work unit | description |
 | ------------- | -------- |
 | ckanext-scheming integration | |
 | ckanext-combination integration| |
+| ckanext-repeating integration| |
 
 |Deliverables | 
 | ------ |
