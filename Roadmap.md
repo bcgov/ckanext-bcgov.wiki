@@ -31,11 +31,15 @@ _The following table is an effort to group the work by driving motivations_
 | --------- | ----------- |
 |[Audit CKAN implementations and their adoption of Extensions](#audit-ckan-implementations-and-their-adoption-of-extensions)|
 
+****
 # Upgrade [BCGOV/CKAN](https://github.com/bcgov/ckan) (based on 2.5.4) to the latest stable release (2.7)
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-| | |
+| What precisely is the problem with the OFI service?| apps.gov.bc.ca is no a public domain.  There is a call made from the CKAN service to that subdomain.  Because DLV is in OpenShift it is not able to resolve the name or the network.<br>Leo suggested the call to determine privs should be made from the client (web browser) not the back-end server.<br> this further precipitates the need to implement the POW|
+|Is OpenShift Production Ready? |No.  We will have DLV in OpenShift. TEST and PROD will remain where they are.  Operating DLV in OpenShift grants Highway3 and the catalogue team more visibilty into the DLV operating environment.|
+| What is the timeline for the upgrade being completed in PROD?| We've decided to push the upgrade into TEST (Dec 19, 2017). Mat is working right now on creating a ticket.|
+|Is there documentation that describes the configuration?||
 
 | Technical work unit | description |
 | ------------- | -------- |
