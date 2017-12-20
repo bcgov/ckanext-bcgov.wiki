@@ -148,6 +148,7 @@ More detail needed here.
 
 | Questions/Unknowns | answers |
 | ---- | ---- |
+|Is federation a simple matter of running a harvester?|No.  If we were to harvest other catalogue's metadata, their schema must be the same as ours.|
 | Who are the contacts in each jurisdiction? | Ian Ward for the feds (BoxKite guy?) |
 | Does the Federal government have any documented guidelines on federation? | |
 | What requirements does each jurisdiction have in order to federate with us? | |
@@ -166,13 +167,13 @@ More detail needed here.
 | |
 
 From my discussion with Greg Lawrance:  
-**Q:** Is ferderation a simple matter of runnin a harvester?  
+**Q:** Is federation a simple matter of running a harvester?  
 **A:** No.  If we were to harvest other catalogue's metadata, their schema must be the same as ours.  
 > Greg questioned the value of collecting other catalogue's metadata.
 > Google is the _de facto_ search engine that everyone uses. It is ubiquitous.  We don't want to reinvent/reproduce what they already do.
-> Harvesting other catalogues is only one side of the federation equation: Say the feds want to federate with us, again our catalogue would need to ahve the same metadata fields as theirs.
+> Harvesting other catalogues is only one side of the federation equation: Say the feds want to federate with us, again our catalogue would need to have the same metadata fields as theirs.
 >   It is an objective of the federal government to federate.  If someone searches their catalogue and they find “bear habitat” data that comes from our (BC) catalogue, They would be very happy.
-> I asked if we have contacts or how to go about it.
+> I asked Greg if we have contacts or how to go about it.
 > **Yes**, reach out to someone and ask them what their plan is, how close they are to it, what they need from us, etc.  
 > Greg reminded me that our catalogue is in English – **Do the feds have a plan for translation?**
 > Greg mentioned some names: Ian Ward for the feds (BoxKite guy?)   Greg assured me that Ian is sharp (my word).  If they were to harvest our data they would do it wisely.  
@@ -198,6 +199,8 @@ From my discussion with Greg Lawrance:
 | Questions/Unknowns | Answers |
 | ---- | ---- |
 | Is this simply a matter of adding `ckanext-dcat`?| |
+| what does this extension provide? | it adds endpoint that server RDF/XML, Turtle, N-Triples, and JSON-LD. see [ckanext-dcat#dataset-endpoints](https://github.com/ckan/ckanext-dcat#dataset-endpoints)|
+| Why do this?| the ckanext-dcat extension will position the catalogue to be federation-capable.  At the same time, it will improve the quality of search results in google, and other search engines.  This is because describing our content with RDF/DCAT is a recommendation of Schema.org.| 
 
 | Technical work unit | description |
 | ------------- | -------- |
@@ -255,7 +258,11 @@ We are currently working to unify the order experience using the POW though ther
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-| | |
+|Is our current Disqus installation broken or misconfigured?| After some analysis from jared, it was determined that it is out of date with the current API|
+|Do we want to fixit/Keep it?| The feeling is no.  We are using a free tier and may be in violation of some license,  Using the payed tier would introduce other issues: Disqus serves up advertising. The license may not work with what we require|
+|can we abandon the commenting system completely?| A requirement of Open Data, as defined by the previous government, is that the public must be able to comment on data.  There is no strict literal definition of how commenting capabilities be provided.  We could simply have a form or an email address|
+|Are there other concerns about operating a commenting system in general?|Yes.  Moderation.  Do we have the capacity to moderate a commenting system?|
+| Disqus is an official extension of CKAN.  Is it being abandoned?| |
 
 | Technical work unit | description |
 | ------------- | -------- |
@@ -413,7 +420,7 @@ BCGOV web content taxonomy - has 15 subjects - was based on the Canadian federal
 
 While it may be beneficial to apply BCGov web content subject categories to digital resources for various reasons - and replace Sectors - more investigation of how cross jurisdictional -federated search with Canada and the other provinces would work is necessary. One simple fix would be to apply duplicate GovCanada subjects  where a BCGov combination subject is present.
 
-## Catalogue Story
+## Catalogue Historical Context
 - Metadata records are group into Sectors.  
 - We want to use Subject categories instead - the same subject categories as used by the Federal government.
 - There is an existing ticket for this: [#153](https://github.com/bcgov/ckanext-bcgov/issues/153)
@@ -423,7 +430,7 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 - This may be a barrier to federating with the Government of Canada Catalogue.
 - Other?
 
-## Data warehouse, BCGW Story
+## Data warehouse, BCGW Context
 - DataBC evolved from GeoBC.  
 - Data in the BCGW was initially classified from a GeoBC (Dirty ministries) perspective (Do I have that right?).
 - The classification hierarchy is documented here:  http://apps.bcgov/standards/dbc/Data_Classification_Hierarchy
@@ -444,7 +451,7 @@ While it may be beneficial to apply BCGov web content subject categories to digi
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-| | |
+| What specifically needs to be done?| My understanding is that we simply need to add ckanext-dcat and with that configure and define the serialization format we wish to support - I suggest we go with JSON-LD.  This is about improving search results.  There are tools and methods to test changes and measure success using SEO tools provided by google.|
 
 | Technical work unit | description |
 | ------------- | -------- |
