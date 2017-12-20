@@ -64,7 +64,7 @@ This is "in progress".
 
 | Questions/Unknowns | Answers |
 | ---- | ---- |
-|**Question raised by Greg:**<br><ul><li> * our current system has many assertions built into the form submissions.  This was quite a big deal</li><br><li> * Does scheming have facilities that satisfy our form validation/assertion needs?</li></ul> | Still to be verified but in my reading it appears that assertions are a capability of Scheming|
+|**Question raised by Greg:**<br><ul><li>our current system has many assertions built into the form submissions.  This was quite a big deal</li><br><li>Does scheming have facilities that satisfy our form validation/assertion needs?</li></ul> | Still to be verified but in my reading it appears that assertions are a capability of Scheming|
 
 | Technical work unit | description |
 | ------------- | -------- |
