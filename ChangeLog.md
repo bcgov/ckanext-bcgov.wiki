@@ -24,6 +24,29 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### To Be Fixed
 - Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6)
 
+- Add SPATIAL_DATA_TYPE to core BCGOV Schema
+- Add "Dataset Usage" tab to Data Catalogue banner
+- Remove "Record Last Modified" from display in search results
+- resources added through OFI records added 'Formats' with incorrect case.  
+- Add number of record views and resource download to the record page and its search results summary
+- Resource `last modified` date is presenting `GMT` rather than local time.
+- Update to Postgres 9.5.x
+- `EPSG_3005 - NAD83 BC Albers` not default projection on resources for geographic datasets.
+- `HTTP 500` generated when _non-truthy_ or _non-falsy_ values set for `all_fields` parameter.
+- Navigating back from a selected sub-organizationdoes not correctly return the user to the parent organization in the Organization page.
+- dataset type facets do not function on search page
+- list alignment in desktop browser
+- Move back to core ckan
+- Resource "Supplemental Information" markdown not being rendered.
+- Return to PIP core release using 2.5.3BC
+- Data Explorer not working in CAT, works in CAD
+- Activity Stream" link in dataset page is broken
+- There are two Data API buttons in CAD
+- Adopt Standard Header on Data Usage Page
+- Search for `trapline` fails to return results.
+- POW/OFI Integration
+- Add `SOURCE_DATABASE` to core schema
+
 ***
 ## Released
 ***
