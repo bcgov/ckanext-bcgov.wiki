@@ -17,35 +17,46 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ***
 
-## 1.7.3 - 20187-05-21
+## 1.8.x - 2018-0?-??
 ### To Be Added
+- _the full scope has yet to be decided on_
 - _Implement Scheming extension [ckanext-scheming](https://github.com/ckan/ckanext-scheming) : Investigating_
-- _Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7 : In progress_
-### To Be Fixed
-- Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6)
 
-- Add SPATIAL_DATA_TYPE to core BCGOV Schema
-- Add "Dataset Usage" tab to Data Catalogue banner
-- Remove "Record Last Modified" from display in search results
-- resources added through OFI records added 'Formats' with incorrect case.  
-- Add number of record views and resource download to the record page and its search results summary
+### To Be Fixed
+- _Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6) : don't know the status of this_ 
+
+
+## 1.7.3 - 2018-05-23
+### Fixed
+- Resources added through OFI records added 'Formats' with incorrect case.  
 - Resource `last modified` date is presenting `GMT` rather than local time.
-- Update to Postgres 9.5.x
 - `EPSG_3005 - NAD83 BC Albers` not default projection on resources for geographic datasets.
 - `HTTP 500` generated when _non-truthy_ or _non-falsy_ values set for `all_fields` parameter.
-- Navigating back from a selected sub-organizationdoes not correctly return the user to the parent organization in the Organization page.
 - dataset type facets do not function on search page
 - list alignment in desktop browser
-- Move back to core ckan
 - Resource "Supplemental Information" markdown not being rendered.
-- Return to PIP core release using 2.5.3BC
 - Data Explorer not working in CAT, works in CAD
 - Activity Stream" link in dataset page is broken
 - There are two Data API buttons in CAD
-- Adopt Standard Header on Data Usage Page
 - Search for `trapline` fails to return results.
-- POW/OFI Integration
+
+### Added
+- Rebase [bcgov/ckan](https://github.com/bcgov/ckan) based on [ckan/ckan](https://github.com/ckan/ckan) 2.5.4 to 2.7.2
+- POW/OFI Integration (Persistent Order Widget and Order Fulfillment Interface)
+- Add SPATIAL_DATA_TYPE to core BCGOV Schema
 - Add `SOURCE_DATABASE` to core schema
+- Add "Dataset Usage" tab to Data Catalogue banner
+
+### Changed
+- Move back to core ckan
+- Return to PIP core release using 2.5.3BC
+- Update to Postgres 9.5.x
+- Navigating back from a selected sub-organizationdoes not correctly return the user to the parent organization in the Organization page.
+- Add number of record views and resource download to the record page and its search results summary
+- Adopt Standard Header on Data Usage Page
+
+### Removed
+- Remove "Record Last Modified" from display in search results
 
 ***
 ## Released
