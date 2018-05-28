@@ -25,6 +25,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### To Be Fixed
 - _Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6) : don't know the status of this_ 
 
+***
+## Released
+***
+
+[Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
+
+***
 
 ## 1.7.3 - 2018-05-23
 ### Fixed
@@ -58,13 +65,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - Remove "Record Last Modified" from display in search results
 
-***
-## Released
-***
-
-[Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
-
-***
 ## 1.6.6 - 2017-09-28
 ### Changed
 - OFI orders for entire province no longer send a bounding box.
