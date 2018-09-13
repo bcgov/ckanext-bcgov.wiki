@@ -32,6 +32,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 [Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
 
 ***
+## 1.7.4 - 2018-06-01
+
+### Fixed
+- Removed a hard-code value.  This value incorrectly configured the url for the Order Fulfillment Interface (OFI) API call. This prevented Orders from being submitted to the API.
+- Corrected incorrect reference in code to ini settings.  Defaults were used and masked the issue.
+- Fixed error message presented to user when they omit supplying a value for the new mandatory field: `resource_storage_location`
 
 ## 1.7.3 - 2018-05-23
 ### Fixed
