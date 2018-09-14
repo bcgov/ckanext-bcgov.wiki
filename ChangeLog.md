@@ -16,6 +16,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## Unreleased
 
 ***
+## 1.7.10 - 2018-09-23
+
+### Fixed
+- Removed hard-coded default settings for Persistent Order Widget (POW) order submission. The hard-coded values defaulted to an Area Of interest (AOI) that would cause orders to fail. 
+- To submit orders for IDIR restricted datasets, a parameter is passed to the `POW` ```secureSite```.  This parameter was incorrectly being set from a setting in the ckan.ini.  The parameter is now determined by testing if there is a logged in user.  The incorrect value meant that IDIR restricted datasets could not be ordered.
+- The signature of configuration settings used in helper functions was incorrect.  Because there were default values in the calls the issue never presented as a bug.  The signatures for the settings has been corrected. 
+### Changed
+- There were a number of hard-coded values in modules.  These have been removed and made into ini settings
+
+### Added
+- In the POW order object a required parameter was missing `aoi`.  Because this value was absent order were failing to be submitted.
 
 ## 1.8.x - 2018-0?-??
 ### To Be Added
