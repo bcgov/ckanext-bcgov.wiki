@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - There were a number of hard-coded values in modules.  These have been removed and made into ini settings
 
 ### Added
-- In the POW order object a required parameter was missing `aoi`.  Because this value was absent order were failing to be submitted.
+- In the POW order object, a required parameter, was missing `aoi`.  Because this value was absent order were failing to be submitted.
 
 ## 1.8.x - 2018-0?-??
 ### To Be Added
