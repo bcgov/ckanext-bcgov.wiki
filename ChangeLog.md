@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## Unreleased
 
 ***
-## 1.7.10 - 2018-11-??
+## 1.7.13 - 2018-11-20
 
 ### Fixed
 - Removed hard-coded default settings for Persistent Order Widget (POW) order submission. The hard-coded values defaulted to an Area Of interest (AOI) that would cause orders to fail. 
