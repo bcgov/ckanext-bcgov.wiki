@@ -28,14 +28,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - In the POW order object, a required parameter was missing `aoi`.  Because this value was absent order could not use Mapsheets to limit Area Of Interest (AOI).
 
-## 1.8.x - 2018-0?-??
-### To Be Added
-- _the full scope has yet to be decided on_
-- _Implement Scheming extension [ckanext-scheming](https://github.com/ckan/ckanext-scheming) : Investigating_
-
-### To Be Fixed
-- _Reference to bootstrap CSS resource from OpenLayers resolves correctly. (moved from 1.6.6) : don't know the status of this_ 
-
 ***
 ## Released
 ***
