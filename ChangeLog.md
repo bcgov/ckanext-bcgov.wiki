@@ -16,18 +16,28 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## Unreleased
 
 ***
-## 1.7.13 - 2018-11-20
+## 1.7.15 - 2018-12-04
 
 ### Fixed
-- Removed hard-coded default settings for Persistent Order Widget (POW) order submission. The hard-coded values defaulted to an Area Of interest (AOI) that would cause orders to fail. 
-- To submit orders for IDIR restricted datasets, a parameter is passed to the `POW` ```secureSite```.  This parameter was incorrectly being set from a setting in the ckan.ini.  The parameter is now determined by testing if there is a logged in user.  The incorrect value meant that IDIR restricted datasets could not be ordered.
-- The signature of configuration settings used in helper functions was incorrect.  Because there were default values in the calls the issue never presented as a bug.  The signatures for the settings has been corrected. 
-- 440 metadata records containing a total of 736 resources omitted the `resource_storage_location` schema element; On 2018-10-27 the field and an appropriate value, was configured using a maintenance script (python).  This was a one-time fix.  All new records will include this field and have a value set.
-### Changed
-- There were a number of hard-coded values in modules.  These have been removed and made into ini settings
+
+The following user story has been enabled:
+As a logged in user, use the POW to submit an order for a geospatial dataset that is restricted to IDIR download.
+
+Fixed clippingMethodType so that secure orders from the POW can succeed.
+
+### Removed
+
+Remove snowplow code snippet - testing is complete and it can be removed from all environments.
 
 ### Added
-- In the POW order object, a required parameter was missing `aoi`.  Because this value was absent order could not use Mapsheets to limit Area Of Interest (AOI).
+
+The following user story has been enabled:
+
+As a user with a BCeID Business Account,
+
+I want the ability to download restricted data, BCeID restricted and Named BCeID user restricted, as I am able to do using the current (to be retired) distribution interface
+
+so that my ability to download and use BC eID restricted data continues after the old distribution interface has been shut down and replace by the Persistent Order Widget (POW).
 
 ***
 ## Released
