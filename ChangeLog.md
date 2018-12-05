@@ -16,28 +16,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## Unreleased
 
 ***
-## 1.7.15 - 2018-12-04
-
-### Fixed
-
-The following user story has been enabled:
-As a logged in user, use the POW to submit an order for a geospatial dataset that is restricted to IDIR download.
-
-Fixed clippingMethodType so that secure orders from the POW can succeed.
-
-### Removed
-
-Remove snowplow code snippet - testing is complete and it can be removed from all environments.
-
-### Added
-
-The following user story has been enabled:
-
-As a user with a BCeID Business Account,
-
-I want the ability to download restricted data, BCeID restricted and Named BCeID user restricted, as I am able to do using the current (to be retired) distribution interface
-
-so that my ability to download and use BC eID restricted data continues after the old distribution interface has been shut down and replace by the Persistent Order Widget (POW).
 
 ***
 ## Released
@@ -46,6 +24,24 @@ so that my ability to download and use BC eID restricted data continues after th
 [Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
 
 ***
+## 1.7.15 - 2018-12-04
+
+### Fixed
+
+* Fixed `clippingMethodType` so that secure orders from the Persistent Order Widget (POW) can succeed.  The user story linked to this: 
+> As a logged in user, use the POW to submit an order for a geospatial dataset that is restricted to IDIR download
+
+### Removed
+
+* Remove snowplow code snippet - testing is complete and it can be removed from all environments.
+
+### Added
+
+* The `clippingMethodType` fix listed above, and configuration changes deliver value on the following stories:
+> As a user with a BCeID Business Account,
+> I want the ability to download restricted data, BCeID restricted and Named BCeID user restricted, as I am able to do using the current (to be retired) distribution interface
+> so that my ability to download and use BC eID restricted data continues after the old distribution interface has been shut down and replace by the Persistent Order Widget (POW).
+
 ## 1.7.13 - 2018-11-20
 
 ### Fixed
