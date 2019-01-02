@@ -17,6 +17,37 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ***
 
+## 1.7.1? - 2019-01-08
+
+### Added
+
+* Catalogue Administrators can report on web analytics using Snowplow Analytics provided by GDX
+* Additional Download Audience choices to the “Who can download this dataset”
+* Add additional audience choices to the “Who can view this Data”
+* Better checking for chrome browser support.
+
+### Changed
+
+* Permalink Button Appears to do Nothing
+* Amend incompatible browser error message
+* ‘Resource Storage Location’ no set correctly for POW resources.
+* Changed the language on the error for a bad browser.Show the same unauthorized page as the datasets show for consistency. datasets show for consistency.User page gives server error when not logged in.
+* Organization name of records should link to organization page not dataset page.
+
+### Fixed
+
+* Register API button had an invalid URL and was hard-coded.
+* Sub-Organization "About page" is broken.
+* Exception when setting the ‘Resource update Cycle’
+* Formatting of metadata element headings in Additional Information section is inconsistent
+* Delete icon broken in organization members list
+* Fix tab issue on input screen
+* The Contact Sub-org list blanked out when you enter a contact email address
+* Correct spelling of centroid in geographic dataset addition page
+* Links to ‘Markdown Formatting’ in ‘Manage BCGW Resource’ form do nothing
+* Bug: Cannot add OFI resources in the add dataset workflow
+* OFI resource still available even after the table name has been changed.
+
 ***
 ## Released
 ***
