@@ -26,6 +26,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## 1.7.17 - 2019-01-25
 
+* Reverted this as it had unintended consequences: Bug: Cannot add OFI resources in the add dataset workflow
+
 ## 1.7.16 - 2019-01-08
 
 ### Added
