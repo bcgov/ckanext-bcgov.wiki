@@ -17,7 +17,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ***
 
-## 1.7.1? - 2019-01-08
+
+***
+## Released
+***
+
+[Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
+
+## 1.7.16 - 2019-01-08
 
 ### Added
 
@@ -47,12 +54,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 * Links to ‘Markdown Formatting’ in ‘Manage BCGW Resource’ form do nothing
 * Bug: Cannot add OFI resources in the add dataset workflow
 * OFI resource still available even after the table name has been changed.
-
-***
-## Released
-***
-
-[Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
 
 ***
 ## 1.7.15 - 2018-12-04
