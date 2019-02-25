@@ -24,6 +24,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 [Release Tag Ledger](https://github.com/bcgov/ckanext-bcgov/releases)
 
+## 1.7.17 - 2019-01-25
+
 ## 1.7.16 - 2019-01-08
 
 ### Added
